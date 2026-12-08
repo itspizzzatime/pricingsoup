@@ -35,7 +35,6 @@
     "student_pricing_csv": "student_pricing_results.csv",
     "portfolio_mc_summary_csv": "portfolio_mc_summary.csv",
     "student_pricing_columns": [
-      "Policy_ID",
       "Age",
       "Sex",
       "BMI",

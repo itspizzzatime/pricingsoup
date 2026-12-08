@@ -78,7 +78,6 @@ def generate_admin_academic(
 ) -> dict[str, np.ndarray]:
     """Generate Group 1: Admin, Academic, Demographics & Consent fields."""
     units = academic_cfg["academic_units"]
-    ref_year = academic_cfg["reference_year"]
     max_yr_overrides = academic_cfg["program_max_yr_overrides"]
     payer_choices = academic_cfg["payer_choices"]
 
@@ -86,11 +85,10 @@ def generate_admin_academic(
     unit_idx = rng.choice(len(units), size=n_students, p=unit_probs)
 
     suffix_map = {1: "1st", 2: "2nd", 3: "3rd", 4: "4th", 5: "5th"}
-    colleges, programs, year_levels, ages, student_numbers = [], [], [], [], []
-    used_sn: set[str] = set()
+    colleges, programs, year_levels, ages = [], [], [], []
 
-    for idx in unit_idx:
-        unit = units[idx]
+    for unit_index in unit_idx:
+        unit = units[unit_index]
         college = unit["college"]
         prog_list = unit["programs"]
         prog_weights = unit.get("program_weights")
@@ -107,13 +105,11 @@ def generate_admin_academic(
             yr_label = f"SHS Grade {yr_num}"
             base_age = 16 if yr_num == 11 else 17
             age = int(np.clip(base_age + rng.choice([0, 1], p=[0.75, 0.25]), 16, 19))
-            entry_year = ref_year - (yr_num - 11)
         elif program == "BS Basic Human Studies (LEAPMed)":
             yr_num = int(rng.choice([1, 2], p=[0.52, 0.48]))
             yr_label = f"{suffix_map[yr_num]} Year"
             base_age = 17 + yr_num
             age = int(np.clip(base_age + rng.choice([0, 1], p=[0.80, 0.20]), 18, 21))
-            entry_year = ref_year - (yr_num - 1)
         else:
             if max_yr == 5:
                 yr_num = int(rng.choice([1, 2, 3, 4, 5], p=[0.24, 0.22, 0.20, 0.18, 0.16]))
@@ -128,19 +124,10 @@ def generate_admin_academic(
                     25,
                 )
             )
-            entry_year = ref_year - (yr_num - 1)
-
-        while True:
-            sn = f"{entry_year}-{int(rng.integers(100000, 1_000_000))}"
-            if sn not in used_sn:
-                used_sn.add(sn)
-                break
-
         colleges.append(college)
         programs.append(program)
         year_levels.append(yr_label)
         ages.append(age)
-        student_numbers.append(sn)
 
     colleges_arr = np.array(colleges)
     programs_arr = np.array(programs)
@@ -164,7 +151,6 @@ def generate_admin_academic(
 
     return {
         "policy_ids": np.array([f"POL-{i + 1:04d}" for i in range(n_students)]),
-        "student_numbers": np.array(student_numbers),
         "colleges": colleges_arr,
         "programs": programs_arr,
         "year_levels": np.array(year_levels),
@@ -480,7 +466,6 @@ def generate_cohort(
     df_admin = pd.DataFrame(
         {
             "Policy_ID": admin["policy_ids"],
-            "Student_Number": admin["student_numbers"],
             "College_Faculty": admin["colleges"],
             "Degree_Program": admin["programs"],
             "Year_Level": admin["year_levels"],

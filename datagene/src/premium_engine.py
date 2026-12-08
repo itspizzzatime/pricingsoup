@@ -8,6 +8,11 @@ from typing import Any, Dict, List, Tuple
 import numpy as np
 import pandas as pd
 
+try:
+    from src.csv_safety import spreadsheet_safe_frame
+except ModuleNotFoundError:
+    from csv_safety import spreadsheet_safe_frame
+
 
 def map_plan_av(val: Any, av_rules: List[List[Any]], default_av: float) -> float:
     """Map plan tier text to Actuarial Value (AV) using ordered keyword rules."""
@@ -221,9 +226,12 @@ def export_pricing_outputs(
     output_dir: str | Path = ".",
     export_csv: bool = True,
 ) -> Tuple[pd.DataFrame, Dict[str, Path]]:
-    """Export strictly pseudonymized Stage 3/4 CSV outputs (zero PII)."""
+    """Export Stage 3/4 pricing outputs without direct identifiers or spreadsheet formulas."""
     exp_cfg = pricing_cfg["export"]
-    cols = [c for c in exp_cfg["student_pricing_columns"] if c in df_priced.columns]
+    cols = [
+        c for c in exp_cfg["student_pricing_columns"]
+        if c in df_priced.columns and c != "Policy_ID"
+    ]
     df_pricing_export = df_priced[cols].copy()
 
     out_path = Path(output_dir)
@@ -235,8 +243,8 @@ def export_pricing_outputs(
     }
 
     if export_csv:
-        df_mlr_coefs.to_csv(paths["mlr_coefficients"], index=False)
-        df_pricing_export.to_csv(paths["student_pricing"], index=False)
-        mc_summary.to_csv(paths["portfolio_mc_summary"], index=False)
+        spreadsheet_safe_frame(df_mlr_coefs).to_csv(paths["mlr_coefficients"], index=False)
+        spreadsheet_safe_frame(df_pricing_export).to_csv(paths["student_pricing"], index=False)
+        spreadsheet_safe_frame(mc_summary).to_csv(paths["portfolio_mc_summary"], index=False)
 
     return df_pricing_export, paths

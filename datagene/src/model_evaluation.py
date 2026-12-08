@@ -5,7 +5,6 @@ from __future__ import annotations
 import copy
 from typing import Any
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from scipy import stats
@@ -343,82 +342,3 @@ def evaluate_overall_model(
         "mc_exp_gross": mc_exp_gross,
         "mlr_term_gross": mlr_term_gross,
     }
-
-
-# =============================================================================
-# 3. 2x2 Model Evaluation Diagnostic Dashboard
-# =============================================================================
-
-def plot_model_evaluation(
-    df_priced: pd.DataFrame,
-    eval_results: dict[str, Any],
-    figsize: tuple[float, float] = (15, 11),
-) -> plt.Figure:
-    """Plot 2x2 MLR & Overall Actuarial Model Evaluation diagnostics."""
-    fig, axes = plt.subplots(2, 2, figsize=figsize)
-    actual = eval_results["actual_term_gross"]
-    pred_mc = eval_results["mc_exp_gross"]
-    pred_mlr = eval_results["mlr_term_gross"]
-    decile_lift = eval_results["decile_lift"]
-    stress = eval_results["stress_tests"]
-
-    # Panel 1: Decile Calibration (Actual vs. MC Expected Gross Loss)
-    ax = axes[0, 0]
-    x = decile_lift["Decile"].astype(int).to_numpy()
-    ax.plot(x, decile_lift["Mean_Actual_PHP"], "o-", lw=2, color="#1f77b4", label="Actual Term Gross Claim")
-    ax.plot(x, decile_lift["Mean_MC_Pred_PHP"], "s--", lw=2, color="#d62728", label="MC Expected Gross Loss")
-    ax.set_title("1. Decile Lift & Calibration (Actual vs. Predicted)")
-    ax.set_xlabel("Predicted Risk Decile (1 = Lowest, 10 = Highest)")
-    ax.set_ylabel("Mean Term Gross Claim (PHP)")
-    ax.set_xticks(x)
-    ax.grid(alpha=0.25)
-    ax.legend(fontsize=8.5)
-
-    # Panel 2: MLR Residuals vs. Fitted Values (Heteroskedasticity Check)
-    ax = axes[0, 1]
-    resid_mlr = actual - pred_mlr
-    colors = {"Low (R1)": "#2ca02c", "Moderate (R2)": "#ff7f0e", "High (R3)": "#d62728"}
-    for st, col in colors.items():
-        m = (df_priced["Initial_State_S0"] == st).to_numpy()
-        ax.scatter(pred_mlr[m], resid_mlr[m], alpha=0.45, s=18, color=col, label=st)
-    ax.axhline(0.0, color="black", linestyle="--", lw=1.2)
-    ax.set_title("2. Stage 3 MLR Residuals vs. Fitted Term Claims")
-    ax.set_xlabel("Fitted Static MLR Term Claim (PHP)")
-    ax.set_ylabel("Residual (Actual - Fitted, PHP)")
-    ax.grid(alpha=0.25)
-    ax.legend(fontsize=8.5)
-
-    # Panel 3: Actuarial Lorenz Curve (Normalized Gini)
-    ax = axes[1, 0]
-    order = np.argsort(pred_mc, kind="mergesort")
-    cum_pop = np.linspace(0.0, 1.0, len(actual) + 1)
-    cum_model = np.concatenate([[0.0], np.cumsum(actual[order]) / actual.sum()])
-    cum_oracle = np.concatenate([[0.0], np.cumsum(np.sort(actual)) / actual.sum()])
-    gini_mc = eval_results["overall_kpis"]["Normalized_Gini_MC"]
-
-    ax.plot(cum_pop, cum_pop, ":", color="gray", label="Random (Equality)")
-    ax.plot(cum_pop, cum_model, lw=2.2, color="#1f77b4", label=f"MC Pricing Model (Norm. Gini = {gini_mc:.3f})")
-    ax.plot(cum_pop, cum_oracle, "--", lw=1.5, color="#2ca02c", label="Oracle (Perfect Foresight)")
-    ax.set_title("3. Actuarial Lorenz Curve (Risk-Ordering Power)")
-    ax.set_xlabel("Cumulative Share of Insured Students")
-    ax.set_ylabel("Cumulative Share of Actual Claims")
-    ax.grid(alpha=0.25)
-    ax.legend(fontsize=8.5)
-
-    # Panel 4: Scenario Stress-Test MLR Comparison
-    ax = axes[1, 1]
-    y_pos = np.arange(len(stress))
-    ax.barh(y_pos + 0.2, stress["Mean_MLR_Pct"], height=0.35, color="#4e79a7", label="Mean MLR (%)")
-    ax.barh(y_pos - 0.2, stress["P99_MLR_Pct"], height=0.35, color="#e15759", label="P99 MLR (%)")
-    ax.axvline(85.0, color="darkorange", linestyle="--", lw=1.5, label="85% Pricing Ceiling")
-    ax.axvline(100.0, color="darkred", linestyle="-", lw=1.5, label="100% Solvency Limit")
-    ax.set_yticks(y_pos)
-    ax.set_yticklabels(stress["Scenario"], fontsize=8.5)
-    ax.invert_yaxis()
-    ax.set_xlabel("Portfolio Medical Loss Ratio (%)")
-    ax.set_title("4. Solvency Stress Tests (vs. Baseline Premiums)")
-    ax.grid(axis="x", alpha=0.25)
-    ax.legend(fontsize=8, loc="lower right")
-
-    plt.tight_layout()
-    return fig

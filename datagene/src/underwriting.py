@@ -54,7 +54,7 @@ def run_compliance_gate(
     df_raw: pd.DataFrame,
     admin_csv_path: str | Path | None = None,
 ) -> tuple[pd.DataFrame, dict[str, Any]]:
-    """Optional RA 10173 consent gating and 'None'-preservation check.
+    """Apply RA 10173 consent gating and preserve literal 'None' health categories.
 
     Reads ONLY Policy_ID, Under_18_Guardian_Consent, and DPA_Automated_Scoring_Consent
     from df_admin.csv so PII columns are never loaded into memory or exported.
@@ -70,10 +70,10 @@ def run_compliance_gate(
             "Found NaN in Primary_Medical_Condition. Reload df_raw.csv with keep_default_na=False."
         )
 
-    if admin_csv_path is None or not Path(admin_csv_path).exists():
-        report["compliance_gate_applied"] = False
-        report["eligible_rows"] = len(df_raw)
-        return df_raw.copy(), report
+    if admin_csv_path is None:
+        raise ValueError("Administrative consent data is required; refusing to bypass the consent gate.")
+    if not Path(admin_csv_path).is_file():
+        raise FileNotFoundError(f"Administrative consent file not found: {admin_csv_path}")
 
     consent_cols = [
         "Policy_ID",

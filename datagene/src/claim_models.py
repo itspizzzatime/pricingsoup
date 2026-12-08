@@ -69,6 +69,54 @@ def summarize_stage1_cohort(df: pd.DataFrame, markov_cfg: Dict[str, Any]) -> Dic
         "state_distribution": dist,
     }
 
+def fit_negative_binomial_mle(counts: np.ndarray) -> Tuple[float, float, float, float]:
+    """Fit Negative Binomial (r, p) via bounded L-BFGS-B MLE with MoM initialization."""
+    c = np.asarray(counts, dtype=int)
+    mu = float(c.mean())
+    var = float(c.var(ddof=1)) if len(c) > 1 else mu
+    r_mom = float(np.clip((mu**2) / max(var - mu, 1e-3), 1e-2, 1e4))
+
+    def neg_log_lik(log_r: np.ndarray) -> float:
+        r = float(np.exp(log_r[0]))
+        p = r / (r + mu)
+        ll = float(np.sum(stats.nbinom.logpmf(c, r, p)))
+        return -ll if np.isfinite(ll) else 1e30
+
+    res = optimize.minimize(
+        neg_log_lik,
+        x0=np.array([np.log(r_mom)], dtype=float),
+        method="L-BFGS-B",
+        bounds=[(-5.0, 10.0)],
+    )
+    r_hat = float(np.exp(res.x[0])) if res.success else r_mom
+    p_hat = r_hat / (r_hat + mu)
+    return r_hat, p_hat, mu, var
+
+
+def fit_negbinom_diagnostics(df: pd.DataFrame, markov_cfg: Dict[str, Any]) -> pd.DataFrame:
+    """Fit Negative Binomial claim-count diagnostics by Initial Markov State (S0)."""
+    rows = []
+    for state_label in markov_cfg["state_order"]:
+        sub = df.loc[df["Initial_State_S0"] == state_label, "Sim_Total_Claims_12m"].to_numpy(dtype=int)
+        if len(sub) == 0:
+            continue
+        r_hat, p_hat, mu, var = fit_negative_binomial_mle(sub)
+        emp_zero_pct = 100.0 * float((sub == 0).mean())
+        nb_zero_pct = 100.0 * float(stats.nbinom.pmf(0, r_hat, p_hat))
+        rows.append(
+            {
+                "State_Label": state_label,
+                "N_Students": int(len(sub)),
+                "Mean_Claims_12m": round(mu, 3),
+                "Var_Claims_12m": round(var, 3),
+                "Dispersion_Ratio": round(var / max(mu, 1e-9), 3),
+                "NB_Dispersion_r": round(r_hat, 3),
+                "NB_Prob_p": round(p_hat, 4),
+                "Empirical_Zero_Pct": round(emp_zero_pct, 2),
+                "NB_Zero_Pct": round(nb_zero_pct, 2),
+            }
+        )
+    return pd.DataFrame(rows)
 
 def fit_state_mlr_curves(
     df: pd.DataFrame,

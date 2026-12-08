@@ -21,6 +21,7 @@ from src.claim_models import (
     fit_weibull_diagnostics,
     load_and_verify_claims,
 )
+from src.csv_safety import spreadsheet_safe_frame
 from src.monte_carlo import parse_policy_term_months, run_monte_carlo_simulation
 from src.premium_engine import (
     compute_gross_premiums_and_backtest,
@@ -33,6 +34,8 @@ from src.pricing_config import (
     validate_markov_and_mlr_config,
     validate_pricing_config,
 )
+from src.underwriting import run_compliance_gate
+from src.generators import generate_cohort
 
 
 def _make_synthetic_df_claims(n_per_state=(120, 80, 40, 20), seed=123) -> pd.DataFrame:
@@ -145,6 +148,64 @@ class TestStage34PricingPipeline(unittest.TestCase):
         mask = is_truthy_series(s, self.pricing_cfg["riders"]["truthy_values"])
         self.assertEqual(mask.tolist(), [True, False, False, False, False, True, False, True])
 
+    def test_compliance_gate_fails_closed_without_consent_file(self) -> None:
+        intake = pd.DataFrame(
+            {
+                "Policy_ID": ["POL-1"],
+                "Age": [20],
+                "Primary_Medical_Condition": ["None"],
+            }
+        )
+        with self.assertRaisesRegex(ValueError, "consent data is required"):
+            run_compliance_gate(intake)
+        with tempfile.TemporaryDirectory() as tmpdir:
+            missing_path = Path(tmpdir) / "missing_admin.csv"
+            with self.assertRaises(FileNotFoundError):
+                run_compliance_gate(intake, admin_csv_path=missing_path)
+
+    def test_compliance_gate_filters_missing_or_denied_consent(self) -> None:
+        intake = pd.DataFrame(
+            {
+                "Policy_ID": ["MINOR-OK", "ADULT-DENIED", "ADULT-OK"],
+                "Age": [17, 20, 19],
+                "Primary_Medical_Condition": ["None", "None", "None"],
+            }
+        )
+        consent = pd.DataFrame(
+            {
+                "Policy_ID": ["MINOR-OK", "ADULT-DENIED", "ADULT-OK"],
+                "Student_Number": ["synthetic-1", "synthetic-2", "synthetic-3"],
+                "Under_18_Guardian_Consent": ["Yes", "Not Applicable", "Not Applicable"],
+                "DPA_Automated_Scoring_Consent": ["Yes", "No", "Yes"],
+            }
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            path = Path(tmpdir) / "admin.csv"
+            consent.to_csv(path, index=False)
+            screened, report = run_compliance_gate(intake, admin_csv_path=path)
+
+        self.assertEqual(screened["Policy_ID"].tolist(), ["MINOR-OK", "ADULT-OK"])
+        self.assertEqual(report["excluded_noncompliant"], 1)
+
+    def test_generated_admin_dataset_omits_direct_student_number(self) -> None:
+        df_admin, _ = generate_cohort(n_students=10, seed=7, config_dir=ROOT / "config")
+        self.assertNotIn("Student_Number", df_admin.columns)
+
+    def test_spreadsheet_safe_export_escapes_formula_text_only(self) -> None:
+        source = pd.DataFrame(
+            {
+                "label": ["=1+1", "  @SUM(A1:A2)", "+cmd", "-2", "normal"],
+                "amount": [-2.0, 3.0, 0.0, 2.0, 1.0],
+            }
+        )
+        safe = spreadsheet_safe_frame(source)
+        self.assertEqual(
+            safe["label"].tolist(),
+            ["'=1+1", "'  @SUM(A1:A2)", "'+cmd", "'-2", "normal"],
+        )
+        self.assertEqual(safe["amount"].tolist(), source["amount"].tolist())
+        self.assertEqual(source["label"].iloc[0], "=1+1")
+
     def test_mlr_counterfactual_monotonicity_and_unbiased_se(self) -> None:
         df = load_and_verify_claims(self.df_raw_claims, self.markov_cfg)
         df_scored, df_coefs, df_diag, resid_cv = fit_state_mlr_curves(df, self.markov_cfg)
@@ -252,6 +313,7 @@ class TestStage34PricingPipeline(unittest.TestCase):
                 self.assertTrue(p.exists())
             for pii_col in ("Student_Name", "Email", "Student_ID", "Phone", "Address"):
                 self.assertNotIn(pii_col, df_exp.columns)
+            self.assertNotIn("Policy_ID", df_exp.columns)
 
 
 if __name__ == "__main__":
