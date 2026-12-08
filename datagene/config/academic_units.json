@@ -1,0 +1,339 @@
+{
+  "reference_year": 2026,
+  "academic_units": [
+    {
+      "college": "College of Accountancy",
+      "programs": [
+        "BS Accountancy",
+        "BS Accounting Information System",
+        "BS Management Accounting"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0498
+    },
+    {
+      "college": "College of Architecture",
+      "programs": [
+        "BS Architecture"
+      ],
+      "default_max_yr": 5,
+      "weight": 0.0473
+    },
+    {
+      "college": "Faculty of Arts and Letters",
+      "programs": [
+        "BA Asian Studies",
+        "BA Behavioral Science",
+        "BA Communication",
+        "BA Creative Writing",
+        "BA Economics",
+        "BA English Language Studies",
+        "BA History",
+        "BA Journalism",
+        "BA Legal Management",
+        "BA Literature",
+        "BA Philosophy",
+        "BA Political Science",
+        "BA Sociology"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.1217
+    },
+    {
+      "college": "College of Commerce and Business Administration",
+      "programs": [
+        "BS Business Administration major in Business Economics",
+        "BS Business Administration major in Financial Management",
+        "BS Business Administration major in Human Resource Management",
+        "BS Business Administration major in Marketing Management",
+        "BS Entrepreneurship"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0725
+    },
+    {
+      "college": "College of Education",
+      "programs": [
+        "Bachelor of Early Childhood Education",
+        "Bachelor of Elementary Education",
+        "Bachelor of Special Needs Education major in Early Childhood Education",
+        "BS Food Technology",
+        "BS Nutrition and Dietetics",
+        "Bachelor of Library and Information Science"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0415
+    },
+    {
+      "college": "Faculty of Engineering",
+      "programs": [
+        "BS Chemical Engineering",
+        "BS Civil Engineering",
+        "BS Electrical Engineering",
+        "BS Electronics Engineering",
+        "BS Industrial Engineering",
+        "BS Mechanical Engineering"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0976
+    },
+    {
+      "college": "College of Fine Arts and Design",
+      "programs": [
+        "Bachelor of Fine Arts major in Advertising Arts",
+        "Bachelor of Fine Arts major in Industrial Design",
+        "BS Interior Design",
+        "Bachelor of Fine Arts major in Painting"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0467
+    },
+    {
+      "college": "College of Information and Computing Sciences",
+      "programs": [
+        "BS Computer Science",
+        "BS Information Systems",
+        "BS Information Technology"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.058
+    },
+    {
+      "college": "Faculty of Medicine and Surgery",
+      "programs": [
+        "BS Basic Human Studies (LEAPMed)"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0525
+    },
+    {
+      "college": "Conservatory of Music",
+      "programs": [
+        "Bachelor of Music in Performance major in Bassoon",
+        "Bachelor of Music in Performance major in Choral Conducting",
+        "Bachelor of Music in Performance major in Clarinet",
+        "Bachelor of Music in Composition",
+        "Bachelor of Music in Performance major in Double Bass",
+        "Bachelor of Music in Performance major in Flute",
+        "Bachelor of Music in Performance major in French Horn",
+        "Bachelor of Music in Performance major in Guitar",
+        "Bachelor of Music in Jazz",
+        "Bachelor of Music in Musicology",
+        "Bachelor of Music in Music Education",
+        "Bachelor of Music in Music Theatre",
+        "Bachelor of Music in Music Technology",
+        "Bachelor of Music in Performance major in Oboe",
+        "Bachelor of Music in Performance major in Orchestral Conducting",
+        "Bachelor of Music in Performance major in Percussion",
+        "Bachelor of Music in Performance major in Piano",
+        "Bachelor of Music in Performance major in Saxophone",
+        "Bachelor of Music in Performance major in Trombone",
+        "Bachelor of Music in Performance major in Trumpet",
+        "Bachelor of Music in Performance major in Tuba",
+        "Bachelor of Music in Performance major in Viola",
+        "Bachelor of Music in Performance major in Violin",
+        "Bachelor of Music in Performance major in Violoncello",
+        "Bachelor of Music in Performance major in Voice"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0112
+    },
+    {
+      "college": "College of Nursing",
+      "programs": [
+        "BS Nursing"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0202
+    },
+    {
+      "college": "Faculty of Pharmacy",
+      "programs": [
+        "BS Biochemistry",
+        "BS Medical Technology",
+        "BS Pharmacy",
+        "BS Pharmacy major in Clinical Pharmacy"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.083
+    },
+    {
+      "college": "Institute of Physical Education and Athletics",
+      "programs": [
+        "BS Fitness and Sports Management"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0129
+    },
+    {
+      "college": "College of Rehabilitation Sciences",
+      "programs": [
+        "BS Occupational Therapy",
+        "BS Physical Therapy",
+        "BS Speech-Language Pathology",
+        "BS Sports Science"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0323
+    },
+    {
+      "college": "College of Science",
+      "programs": [
+        "BS Applied Mathematics major in Actuarial Science",
+        "BS Applied Physics",
+        "BS Biology major in Environmental Biology",
+        "BS Biology major in Medical Biology",
+        "BS Biology major in Molecular Biology and Biotechnology",
+        "BS Chemistry",
+        "BS Data Science and Analytics",
+        "BS Microbiology",
+        "BS Psychology"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0725
+    },
+    {
+      "college": "College of Tourism and Hospitality Management",
+      "programs": [
+        "BS Hospitality Management major in Culinary Entrepreneurship",
+        "BS Hospitality Management major in Hospitality Leadership",
+        "BS Tourism Management major in Recreation and Leisure Management",
+        "BS Tourism Management major in Travel Operation and Service Management",
+        "BS Tourism Management major in Cultural Heritage Management"
+      ],
+      "default_max_yr": 4,
+      "weight": 0.0513
+    },
+    {
+      "college": "Senior High School",
+      "programs": [
+        "STEM Strand",
+        "ABM Strand",
+        "HUMSS Strand",
+        "Health-Allied Strand"
+      ],
+      "default_max_yr": 2,
+      "weight": 0.129
+    }
+  ],
+  "program_max_yr_overrides": {
+    "BS Pharmacy major in Clinical Pharmacy": 5,
+    "BS Basic Human Studies (LEAPMed)": 2
+  },
+  "payer_choices": [
+    "Guardian / Parent",
+    "Student",
+    "Scholarship / Sponsor"
+  ],
+  "placement_choices": [
+    "Classroom",
+    "Laboratory",
+    "Clinical / Hospital Duty",
+    "Manufacturing",
+    "Field Work / Site OJT"
+  ],
+  "placement_rules": {
+    "by_program": {
+      "BS Basic Human Studies (LEAPMed)": {
+        "upper": [0.5, 0.45, 0.05, 0.0, 0.0],
+        "lower": [0.5, 0.45, 0.05, 0.0, 0.0]
+      },
+      "BS Psychology": {
+        "upper": [0.65, 0.0, 0.2, 0.0, 0.15],
+        "lower": [0.85, 0.0, 0.05, 0.0, 0.1]
+      },
+      "BS Applied Mathematics major in Actuarial Science": {
+        "upper": [0.7, 0.3, 0.0, 0.0, 0.0],
+        "lower": [0.9, 0.1, 0.0, 0.0, 0.0]
+      },
+      "BS Data Science and Analytics": {
+        "upper": [0.7, 0.3, 0.0, 0.0, 0.0],
+        "lower": [0.9, 0.1, 0.0, 0.0, 0.0]
+      },
+      "BS Nutrition and Dietetics": {
+        "upper": [0.15, 0.25, 0.55, 0.0, 0.05],
+        "lower": [0.6, 0.4, 0.0, 0.0, 0.0]
+      },
+      "BS Food Technology": {
+        "upper": [0.15, 0.45, 0.0, 0.35, 0.05],
+        "lower": [0.5, 0.5, 0.0, 0.0, 0.0]
+      },
+      "Health-Allied Strand": {
+        "upper": [0.75, 0.2, 0.05, 0.0, 0.0],
+        "lower": [0.75, 0.2, 0.05, 0.0, 0.0]
+      }
+    },
+    "by_college": {
+      "College of Nursing": {
+        "upper": [0.1, 0.1, 0.8, 0.0, 0.0],
+        "lower": [0.55, 0.3, 0.15, 0.0, 0.0]
+      },
+      "College of Rehabilitation Sciences": {
+        "upper": [0.1, 0.1, 0.8, 0.0, 0.0],
+        "lower": [0.55, 0.3, 0.15, 0.0, 0.0]
+      },
+      "Faculty of Pharmacy": {
+        "upper": [0.15, 0.35, 0.5, 0.0, 0.0],
+        "lower": [0.45, 0.55, 0.0, 0.0, 0.0]
+      },
+      "College of Science": {
+        "upper": [0.45, 0.5, 0.05, 0.0, 0.0],
+        "lower": [0.6, 0.35, 0.05, 0.0, 0.0]
+      },
+      "College of Education": {
+        "upper": [0.85, 0.0, 0.0, 0.0, 0.15],
+        "lower": [0.97, 0.0, 0.0, 0.0, 0.03]
+      },
+      "Faculty of Engineering": {
+        "upper": [0.25, 0.25, 0.0, 0.25, 0.25],
+        "lower": [0.65, 0.3, 0.0, 0.05, 0.0]
+      },
+      "College of Architecture": {
+        "upper": [0.45, 0.05, 0.0, 0.05, 0.45],
+        "lower": [0.85, 0.05, 0.0, 0.0, 0.1]
+      },
+      "College of Fine Arts and Design": {
+        "upper": [0.65, 0.05, 0.0, 0.1, 0.2],
+        "lower": [0.85, 0.05, 0.0, 0.05, 0.05]
+      },
+      "College of Tourism and Hospitality Management": {
+        "upper": [0.35, 0.0, 0.0, 0.05, 0.6],
+        "lower": [0.85, 0.0, 0.0, 0.0, 0.15]
+      },
+      "Institute of Physical Education and Athletics": {
+        "upper": [0.35, 0.0, 0.05, 0.0, 0.6],
+        "lower": [0.65, 0.0, 0.0, 0.0, 0.35]
+      }
+    },
+    "default": {
+      "upper": [0.95, 0.03, 0.0, 0.0, 0.02],
+      "lower": [0.95, 0.03, 0.0, 0.0, 0.02]
+    }
+  },
+  "sports": {
+    "choices": [
+      "None / Recreational",
+      "Low-Impact Sport",
+      "Moderate-Impact Sport",
+      "High-Contact Sport"
+    ],
+    "default_probs": [
+      0.64,
+      0.07,
+      0.22,
+      0.07
+    ],
+    "athletic_probs": [
+      0.2,
+      0.15,
+      0.45,
+      0.2
+    ],
+    "athletic_colleges": [
+      "Institute of Physical Education and Athletics"
+    ],
+    "athletic_programs": [
+      "BS Sports Science"
+    ]
+  }
+}

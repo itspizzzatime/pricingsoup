@@ -1,0 +1,1001 @@
+Policy_ID,Student_Number,College_Faculty,Degree_Program,Year_Level,Payer_Identity,Under_18_Guardian_Consent,DPA_Automated_Scoring_Consent
+POL-0001,2025-155856,College of Science,BS Microbiology,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0002,2024-237094,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0003,2025-929667,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0004,2024-514989,Faculty of Pharmacy,BS Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0005,2024-573006,College of Architecture,BS Architecture,3rd Year,Student,Not Applicable,Yes
+POL-0006,2026-987565,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0007,2026-360696,College of Science,BS Microbiology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0008,2024-507580,College of Science,BS Psychology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0009,2024-425067,Faculty of Arts and Letters,BA History,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0010,2025-454799,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0011,2024-630611,Faculty of Engineering,BS Electrical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0012,2025-270545,Senior High School,HUMSS Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0013,2025-517931,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0014,2026-392390,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,1st Year,Student,Not Applicable,Yes
+POL-0015,2024-374529,College of Fine Arts and Design,BS Interior Design,3rd Year,Student,Not Applicable,Yes
+POL-0016,2025-246169,College of Commerce and Business Administration,BS Business Administration major in Business Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0017,2026-800336,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0018,2026-789303,College of Architecture,BS Architecture,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0019,2025-922950,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0020,2026-591370,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0021,2023-770975,College of Science,BS Data Science and Analytics,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0022,2024-746196,Faculty of Engineering,BS Civil Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0023,2026-590027,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0024,2026-966203,Senior High School,STEM Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0025,2025-862580,College of Science,BS Chemistry,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0026,2025-734190,Faculty of Arts and Letters,BA Political Science,2nd Year,Student,Not Applicable,Yes
+POL-0027,2024-828230,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0028,2023-384439,College of Accountancy,BS Accountancy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0029,2023-997071,Faculty of Arts and Letters,BA Philosophy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0030,2023-663604,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0031,2026-670416,College of Rehabilitation Sciences,BS Physical Therapy,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0032,2026-426282,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0033,2026-361633,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0034,2026-135252,Faculty of Engineering,BS Mechanical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0035,2023-311070,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0036,2024-203810,Faculty of Arts and Letters,BA Behavioral Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0037,2023-951311,Faculty of Arts and Letters,BA English Language Studies,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0038,2025-889961,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0039,2023-944601,College of Commerce and Business Administration,BS Entrepreneurship,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0040,2023-528559,Faculty of Pharmacy,BS Biochemistry,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0041,2024-739789,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0042,2026-555776,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0043,2025-816826,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0044,2023-128597,College of Education,BS Food Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0045,2026-206413,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0046,2025-260050,College of Science,BS Psychology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0047,2026-786780,Faculty of Engineering,BS Electrical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0048,2023-915491,College of Commerce and Business Administration,BS Business Administration major in Financial Management,4th Year,Student,Not Applicable,Yes
+POL-0049,2025-311700,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0050,2023-299763,Faculty of Arts and Letters,BA Literature,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0051,2026-903727,Faculty of Civil Law,Juris Doctor,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0052,2026-186485,College of Accountancy,BS Management Accounting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0053,2026-160766,College of Science,BS Biology major in Environmental Biology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0054,2024-492684,Faculty of Pharmacy,BS Biochemistry,3rd Year,Guardian / Parent,Not Applicable,No
+POL-0055,2024-407984,Institute of Physical Education and Athletics,BS Fitness and Sports Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0056,2026-341571,College of Science,BS Applied Physics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0057,2025-139104,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0058,2024-183480,Faculty of Medicine and Surgery,Doctor of Medicine,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0059,2025-777096,Faculty of Arts and Letters,BA Economics,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0060,2025-518211,Faculty of Arts and Letters,BA Literature,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0061,2024-287541,Faculty of Pharmacy,BS Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0062,2026-177384,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0063,2026-868334,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),1st Year,Guardian / Parent,Not Applicable,No
+POL-0064,2024-926093,College of Science,BS Applied Physics,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0065,2023-960139,Faculty of Pharmacy,BS Medical Technology,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0066,2026-885573,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0067,2024-771324,Faculty of Medicine and Surgery,Doctor of Medicine,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0068,2023-517727,College of Education,BS Food Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0069,2026-434829,College of Accountancy,BS Accountancy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0070,2026-332714,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0071,2023-782119,Faculty of Civil Law,Juris Doctor,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0072,2026-446832,Faculty of Engineering,BS Chemical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0073,2024-383274,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0074,2026-159471,College of Commerce and Business Administration,BS Entrepreneurship,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0075,2022-800347,College of Architecture,BS Architecture,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0076,2023-847033,College of Commerce and Business Administration,BS Business Administration major in Business Economics,4th Year,Student,Not Applicable,Yes
+POL-0077,2023-406047,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0078,2024-371048,Faculty of Pharmacy,BS Biochemistry,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0079,2026-711574,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0080,2026-480460,College of Science,BS Applied Mathematics major in Actuarial Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0081,2025-874253,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0082,2025-149743,Faculty of Engineering,BS Civil Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0083,2026-649436,College of Science,BS Psychology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0084,2026-936699,Faculty of Arts and Letters,BA Asian Studies,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0085,2024-203793,College of Accountancy,BS Accountancy,3rd Year,Student,Not Applicable,Yes
+POL-0086,2022-193072,College of Architecture,BS Architecture,5th Year,Student,Not Applicable,Yes
+POL-0087,2025-498345,College of Rehabilitation Sciences,BS Sports Science,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0088,2025-521563,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0089,2024-932447,Faculty of Arts and Letters,BA Sociology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0090,2023-577757,College of Information and Computing Sciences,BS Computer Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0091,2023-824762,Faculty of Arts and Letters,BA History,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0092,2024-689131,Faculty of Pharmacy,BS Medical Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0093,2026-818673,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0094,2024-700042,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Student,Not Applicable,Yes
+POL-0095,2025-441142,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0096,2022-795647,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0097,2025-445323,Faculty of Engineering,BS Civil Engineering,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0098,2024-515636,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0099,2025-388643,Faculty of Arts and Letters,BA Economics,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0100,2026-185175,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0101,2026-450187,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0102,2025-779985,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,2nd Year,Student,Not Applicable,Yes
+POL-0103,2024-934754,College of Commerce and Business Administration,BS Entrepreneurship,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0104,2025-147318,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0105,2024-931510,College of Science,BS Applied Mathematics major in Actuarial Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0106,2024-134687,College of Rehabilitation Sciences,BS Speech-Language Pathology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0107,2024-123879,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0108,2025-546775,College of Commerce and Business Administration,BS Business Administration major in Financial Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0109,2023-892527,College of Architecture,BS Architecture,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0110,2026-152443,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0111,2026-234783,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0112,2025-546931,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,Yes
+POL-0113,2023-967221,College of Education,Bachelor of Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0114,2023-205558,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Student,Not Applicable,Yes
+POL-0115,2023-320008,Faculty of Arts and Letters,BA Behavioral Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0116,2023-919069,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0117,2025-215889,College of Science,BS Biology major in Medical Biology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0118,2023-162011,College of Rehabilitation Sciences,BS Occupational Therapy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0119,2025-159455,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0120,2025-490251,Faculty of Pharmacy,BS Biochemistry,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0121,2024-721114,Faculty of Medicine and Surgery,Doctor of Medicine,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0122,2026-656843,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0123,2024-502603,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0124,2026-267156,Faculty of Engineering,BS Chemical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0125,2023-302145,College of Accountancy,BS Accountancy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0126,2023-624268,College of Information and Computing Sciences,BS Information Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0127,2023-423833,College of Education,BS Food Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0128,2025-284020,Faculty of Arts and Letters,BA English Language Studies,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0129,2023-694640,Faculty of Arts and Letters,BA History,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0130,2024-569876,Conservatory of Music,Bachelor of Music in Performance major in Choral Conducting,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0131,2026-785599,Faculty of Arts and Letters,BA Political Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0132,2026-104262,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0133,2025-851236,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Student,Not Applicable,Yes
+POL-0134,2025-610703,Faculty of Engineering,BS Mechanical Engineering,2nd Year,Student,Not Applicable,Yes
+POL-0135,2023-156805,Conservatory of Music,Bachelor of Music in Performance major in Voice,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0136,2025-270427,College of Accountancy,BS Management Accounting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0137,2025-184857,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0138,2023-847017,College of Information and Computing Sciences,BS Information Systems,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0139,2026-949044,College of Science,BS Biology major in Medical Biology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0140,2024-968836,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0141,2023-787800,College of Information and Computing Sciences,BS Information Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0142,2025-351930,College of Information and Computing Sciences,BS Information Systems,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0143,2026-751465,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0144,2025-169692,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0145,2026-650998,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0146,2023-285237,College of Commerce and Business Administration,BS Entrepreneurship,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0147,2023-564180,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0148,2026-312724,College of Information and Computing Sciences,BS Computer Science,1st Year,Student,Not Applicable,Yes
+POL-0149,2026-156995,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0150,2025-921203,College of Accountancy,BS Accounting Information System,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0151,2023-281680,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0152,2025-877723,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0153,2026-181521,Faculty of Arts and Letters,BA Behavioral Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0154,2026-211287,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0155,2026-267038,Faculty of Arts and Letters,BA Journalism,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0156,2024-827193,Faculty of Pharmacy,BS Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0157,2024-743604,College of Commerce and Business Administration,BS Business Administration major in Financial Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0158,2026-629959,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0159,2025-943069,College of Rehabilitation Sciences,BS Physical Therapy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0160,2023-561338,College of Science,BS Biology major in Medical Biology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0161,2025-760542,Faculty of Arts and Letters,BA History,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0162,2026-650052,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0163,2023-544939,College of Commerce and Business Administration,BS Business Administration major in Business Economics,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0164,2025-820980,College of Accountancy,BS Management Accounting,2nd Year,Student,Not Applicable,Yes
+POL-0165,2023-839992,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Student,Not Applicable,Yes
+POL-0166,2023-674143,Faculty of Engineering,BS Electrical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0167,2024-412906,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0168,2025-964528,College of Science,BS Psychology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0169,2025-830910,College of Education,BS Food Technology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0170,2026-513738,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0171,2026-218039,College of Commerce and Business Administration,BS Business Administration major in Financial Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0172,2023-772542,College of Information and Computing Sciences,BS Computer Science,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0173,2023-199651,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0174,2026-277900,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0175,2024-894543,Faculty of Arts and Letters,BA Communication,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0176,2025-257662,College of Accountancy,BS Management Accounting,2nd Year,Student,Not Applicable,Yes
+POL-0177,2026-232683,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0178,2025-214548,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0179,2025-162938,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0180,2023-773191,College of Science,BS Chemistry,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0181,2026-838501,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0182,2026-258720,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0183,2024-316834,College of Information and Computing Sciences,BS Information Technology,3rd Year,Student,Not Applicable,Yes
+POL-0184,2026-345523,College of Education,Bachelor of Elementary Education,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0185,2025-372668,College of Science,BS Data Science and Analytics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0186,2023-786839,Faculty of Pharmacy,BS Pharmacy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0187,2023-678698,Faculty of Engineering,BS Electronics Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0188,2024-849148,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0189,2023-784196,College of Rehabilitation Sciences,BS Sports Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0190,2026-521810,College of Commerce and Business Administration,BS Business Administration major in Business Economics,1st Year,Guardian / Parent,Not Applicable,Pending
+POL-0191,2026-787119,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0192,2023-741633,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0193,2023-793490,Faculty of Arts and Letters,BA Communication,4th Year,Student,Not Applicable,Yes
+POL-0194,2023-244293,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0195,2025-839975,Faculty of Arts and Letters,BA Economics,2nd Year,Guardian / Parent,Not Applicable,No
+POL-0196,2023-995099,Faculty of Arts and Letters,BA Journalism,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0197,2025-601301,College of Nursing,BS Nursing,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0198,2026-275666,Senior High School,STEM Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0199,2023-462591,Faculty of Arts and Letters,BA Literature,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0200,2026-272729,College of Education,BS Nutrition and Dietetics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0201,2023-338240,College of Science,BS Psychology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0202,2025-709937,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0203,2023-348586,College of Information and Computing Sciences,BS Information Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0204,2025-486961,Faculty of Arts and Letters,BA Asian Studies,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0205,2024-798211,College of Accountancy,BS Management Accounting,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0206,2026-851613,College of Commerce and Business Administration,BS Business Administration major in Marketing Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0207,2023-614050,Faculty of Arts and Letters,BA Journalism,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0208,2025-287198,Faculty of Pharmacy,BS Biochemistry,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0209,2025-180137,Faculty of Arts and Letters,BA Literature,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0210,2026-434388,College of Information and Computing Sciences,BS Computer Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0211,2025-469043,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0212,2024-248329,Faculty of Medicine and Surgery,Doctor of Medicine,3rd Year,Student,Not Applicable,Yes
+POL-0213,2025-470659,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,Yes
+POL-0214,2024-321288,College of Science,BS Applied Mathematics major in Actuarial Science,3rd Year,Student,Not Applicable,Yes
+POL-0215,2025-188009,College of Rehabilitation Sciences,BS Sports Science,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0216,2025-266837,College of Rehabilitation Sciences,BS Occupational Therapy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0217,2023-816454,Faculty of Arts and Letters,BA Communication,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0218,2026-339427,Faculty of Arts and Letters,BA Legal Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0219,2025-221534,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Pending
+POL-0220,2023-302220,Faculty of Engineering,BS Mechanical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0221,2026-131605,College of Education,Bachelor of Elementary Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0222,2026-804614,College of Information and Computing Sciences,BS Information Systems,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0223,2023-865897,Faculty of Pharmacy,BS Pharmacy,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0224,2025-145482,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0225,2024-657024,College of Commerce and Business Administration,BS Business Administration major in Business Economics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0226,2025-802754,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0227,2023-497100,College of Accountancy,BS Management Accounting,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0228,2023-658859,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0229,2026-377810,Faculty of Pharmacy,BS Medical Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0230,2025-871926,Faculty of Arts and Letters,BA History,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0231,2023-818362,Faculty of Arts and Letters,BA English Language Studies,4th Year,Student,Not Applicable,Yes
+POL-0232,2024-327672,Faculty of Engineering,BS Civil Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0233,2026-508412,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0234,2024-241078,Conservatory of Music,Bachelor of Music in Performance major in Voice,3rd Year,Student,Not Applicable,Yes
+POL-0235,2026-693364,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0236,2023-637644,College of Science,BS Biology major in Molecular Biology and Biotechnology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0237,2023-564914,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0238,2025-532048,College of Science,BS Microbiology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0239,2025-286731,College of Accountancy,BS Management Accounting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0240,2024-941359,Faculty of Arts and Letters,BA Economics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0241,2026-926081,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0242,2024-526916,College of Science,BS Data Science and Analytics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0243,2025-775374,College of Commerce and Business Administration,BS Business Administration major in Business Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0244,2025-880566,College of Information and Computing Sciences,BS Computer Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0245,2024-145792,College of Nursing,BS Nursing,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0246,2024-879947,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0247,2026-468581,College of Nursing,BS Nursing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0248,2026-466870,Faculty of Engineering,BS Industrial Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0249,2023-197134,Faculty of Engineering,BS Chemical Engineering,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0250,2024-192544,Faculty of Engineering,BS Electronics Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0251,2025-379405,Faculty of Pharmacy,BS Medical Technology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0252,2023-152323,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0253,2024-336800,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0254,2023-843411,College of Commerce and Business Administration,BS Entrepreneurship,4th Year,Student,Not Applicable,Yes
+POL-0255,2026-219851,College of Commerce and Business Administration,BS Business Administration major in Financial Management,1st Year,Student,Not Applicable,Yes
+POL-0256,2026-155149,College of Rehabilitation Sciences,BS Occupational Therapy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0257,2026-575127,College of Science,BS Psychology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0258,2024-133526,Faculty of Arts and Letters,BA Philosophy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0259,2022-667820,College of Architecture,BS Architecture,5th Year,Student,Not Applicable,Yes
+POL-0260,2024-569912,Conservatory of Music,Bachelor of Music in Music Education,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0261,2025-411457,Faculty of Arts and Letters,BA Literature,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0262,2026-816914,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0263,2023-321717,College of Education,BS Nutrition and Dietetics,4th Year,Student,Not Applicable,Yes
+POL-0264,2023-717444,Faculty of Arts and Letters,BA Sociology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0265,2026-788521,Senior High School,Health-Allied Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0266,2023-720011,Faculty of Arts and Letters,BA English Language Studies,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0267,2025-611950,College of Commerce and Business Administration,BS Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0268,2024-659675,Faculty of Arts and Letters,BA Creative Writing,3rd Year,Student,Not Applicable,Yes
+POL-0269,2024-221571,Faculty of Arts and Letters,BA Sociology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0270,2026-714329,College of Accountancy,BS Accounting Information System,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0271,2025-996479,College of Architecture,BS Architecture,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0272,2025-793866,Faculty of Arts and Letters,BA Communication,2nd Year,Student,Not Applicable,Yes
+POL-0273,2023-313355,College of Architecture,BS Architecture,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0274,2025-784379,Conservatory of Music,Bachelor of Music in Performance major in Bassoon,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0275,2023-657747,Faculty of Pharmacy,BS Biochemistry,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0276,2024-575791,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0277,2025-164665,College of Education,Bachelor of Early Childhood Education,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0278,2025-929516,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0279,2026-965979,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0280,2026-295224,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0281,2024-488751,College of Accountancy,BS Accounting Information System,3rd Year,Student,Not Applicable,Yes
+POL-0282,2024-128934,Faculty of Arts and Letters,BA Literature,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0283,2026-946968,College of Commerce and Business Administration,BS Business Administration major in Business Economics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0284,2024-393614,College of Commerce and Business Administration,BS Business Administration major in Business Economics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0285,2026-950028,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0286,2024-423995,Faculty of Engineering,BS Electronics Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0287,2026-414812,College of Accountancy,BS Management Accounting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0288,2026-775719,Faculty of Engineering,BS Civil Engineering,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0289,2023-406800,College of Information and Computing Sciences,BS Information Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0290,2023-390191,Faculty of Arts and Letters,BA Legal Management,4th Year,Student,Not Applicable,Yes
+POL-0291,2025-302371,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0292,2025-372881,College of Architecture,BS Architecture,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0293,2025-986542,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0294,2025-342217,Faculty of Arts and Letters,BA Sociology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0295,2025-604699,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0296,2025-467490,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0297,2026-397609,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0298,2025-865468,College of Science,BS Biology major in Molecular Biology and Biotechnology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0299,2024-783406,College of Science,BS Applied Mathematics major in Actuarial Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0300,2026-384725,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0301,2026-347527,College of Science,BS Psychology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0302,2026-623554,Faculty of Arts and Letters,BA Sociology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0303,2024-707384,Faculty of Medicine and Surgery,Doctor of Medicine,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0304,2026-664082,College of Information and Computing Sciences,BS Information Systems,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0305,2026-634592,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0306,2024-907637,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,3rd Year,Student,Not Applicable,Yes
+POL-0307,2024-276826,Faculty of Engineering,BS Civil Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0308,2023-603583,Faculty of Pharmacy,BS Pharmacy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0309,2025-766381,College of Commerce and Business Administration,BS Business Administration major in Financial Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0310,2026-533832,Faculty of Arts and Letters,BA Communication,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0311,2026-589347,College of Information and Computing Sciences,BS Information Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0312,2024-569844,Faculty of Engineering,BS Electronics Engineering,3rd Year,Student,Not Applicable,Yes
+POL-0313,2024-878248,College of Commerce and Business Administration,BS Entrepreneurship,3rd Year,Guardian / Parent,Not Applicable,No
+POL-0314,2024-260434,Faculty of Engineering,BS Electrical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0315,2026-246120,Faculty of Engineering,BS Chemical Engineering,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0316,2026-610676,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0317,2026-579333,Faculty of Engineering,BS Mechanical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0318,2023-558343,Faculty of Pharmacy,BS Biochemistry,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0319,2024-276574,College of Education,Bachelor of Early Childhood Education,3rd Year,Student,Not Applicable,Yes
+POL-0320,2025-810409,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0321,2025-944398,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0322,2025-551590,College of Information and Computing Sciences,BS Information Systems,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0323,2024-732593,College of Education,Bachelor of Early Childhood Education,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0324,2026-756802,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0325,2023-380992,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0326,2026-432089,Faculty of Pharmacy,BS Biochemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0327,2023-517530,College of Science,BS Data Science and Analytics,4th Year,Student,Not Applicable,Yes
+POL-0328,2023-293719,College of Information and Computing Sciences,BS Computer Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0329,2026-866549,Faculty of Pharmacy,BS Biochemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0330,2026-934003,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0331,2026-988581,College of Rehabilitation Sciences,BS Speech-Language Pathology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0332,2024-379109,Faculty of Civil Law,Juris Doctor,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0333,2025-226227,Faculty of Pharmacy,BS Biochemistry,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0334,2025-758145,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0335,2023-820864,Faculty of Arts and Letters,BA History,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0336,2024-957677,College of Nursing,BS Nursing,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0337,2022-354536,College of Architecture,BS Architecture,5th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0338,2026-219428,College of Rehabilitation Sciences,BS Occupational Therapy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0339,2025-142635,College of Architecture,BS Architecture,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0340,2026-496969,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0341,2026-351672,Faculty of Arts and Letters,BA Creative Writing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0342,2025-436346,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0343,2026-112399,College of Science,BS Biology major in Medical Biology,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0344,2023-454664,Conservatory of Music,Bachelor of Music in Jazz,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0345,2024-577397,College of Science,BS Microbiology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0346,2025-563620,College of Science,BS Chemistry,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0347,2025-190258,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0348,2024-120041,College of Commerce and Business Administration,BS Business Administration major in Financial Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0349,2023-356326,Conservatory of Music,Bachelor of Music in Performance major in Violin,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0350,2022-763412,College of Architecture,BS Architecture,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0351,2025-138111,College of Nursing,BS Nursing,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0352,2025-232068,Faculty of Arts and Letters,BA History,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0353,2025-561203,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Student,Not Applicable,Yes
+POL-0354,2023-391511,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0355,2026-217829,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0356,2025-339228,College of Information and Computing Sciences,BS Information Technology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0357,2023-481289,College of Science,BS Biology major in Molecular Biology and Biotechnology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0358,2026-974021,College of Science,BS Psychology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0359,2025-873577,College of Information and Computing Sciences,BS Information Technology,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0360,2023-396275,College of Nursing,BS Nursing,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0361,2025-736097,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0362,2026-606752,Faculty of Arts and Letters,BA Creative Writing,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0363,2024-556260,Faculty of Arts and Letters,BA Communication,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0364,2025-707331,College of Architecture,BS Architecture,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0365,2024-413974,Faculty of Pharmacy,BS Medical Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0366,2023-425169,Faculty of Engineering,BS Electronics Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0367,2023-292447,College of Science,BS Biology major in Environmental Biology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0368,2025-135081,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0369,2024-314619,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0370,2025-826249,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0371,2024-739323,College of Science,BS Applied Physics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0372,2026-407384,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0373,2026-579924,Faculty of Engineering,BS Industrial Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0374,2023-112712,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0375,2026-135604,Faculty of Arts and Letters,BA Creative Writing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0376,2026-346515,Faculty of Arts and Letters,BA Economics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0377,2026-273647,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0378,2025-405106,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0379,2026-122684,Faculty of Engineering,BS Electronics Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0380,2023-991728,College of Rehabilitation Sciences,BS Speech-Language Pathology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0381,2025-161203,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Student,Not Applicable,Yes
+POL-0382,2025-252848,Senior High School,Health-Allied Strand,SHS Grade 12,Scholarship / Sponsor,Not Applicable,Yes
+POL-0383,2024-787908,College of Science,BS Biology major in Medical Biology,3rd Year,Student,Not Applicable,Yes
+POL-0384,2023-934358,College of Information and Computing Sciences,BS Computer Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0385,2024-348909,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0386,2026-765291,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0387,2024-413224,College of Rehabilitation Sciences,BS Sports Science,3rd Year,Student,Not Applicable,Yes
+POL-0388,2026-866613,Senior High School,STEM Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0389,2025-974074,Faculty of Arts and Letters,BA Asian Studies,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0390,2025-266598,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0391,2023-781275,Faculty of Pharmacy,BS Medical Technology,4th Year,Student,Not Applicable,Yes
+POL-0392,2025-520953,Faculty of Arts and Letters,BA Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0393,2025-790104,Conservatory of Music,Bachelor of Music in Performance major in French Horn,2nd Year,Student,Not Applicable,Yes
+POL-0394,2024-534983,Faculty of Pharmacy,BS Medical Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0395,2026-106825,College of Accountancy,BS Management Accounting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0396,2023-249413,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0397,2025-304057,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0398,2024-249418,College of Education,BS Nutrition and Dietetics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0399,2026-444957,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0400,2026-262575,College of Fine Arts and Design,BS Interior Design,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0401,2026-365396,College of Education,BS Nutrition and Dietetics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0402,2025-459855,Senior High School,ABM Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0403,2023-334578,College of Science,BS Psychology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0404,2024-541890,Faculty of Arts and Letters,BA Economics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0405,2026-749375,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0406,2026-331472,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0407,2023-908436,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0408,2023-409900,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0409,2025-763686,Faculty of Arts and Letters,BA Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0410,2026-873069,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0411,2024-631952,Faculty of Pharmacy,BS Medical Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0412,2024-629583,Faculty of Pharmacy,BS Biochemistry,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0413,2026-689913,College of Architecture,BS Architecture,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0414,2025-773663,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0415,2025-388144,College of Accountancy,BS Management Accounting,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0416,2026-367181,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0417,2025-329094,Faculty of Arts and Letters,BA Journalism,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0418,2024-335706,College of Science,BS Data Science and Analytics,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0419,2025-997780,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,Yes
+POL-0420,2026-339091,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0421,2024-920665,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0422,2026-991337,College of Accountancy,BS Management Accounting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0423,2023-116968,College of Accountancy,BS Management Accounting,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0424,2024-183506,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0425,2024-172877,College of Nursing,BS Nursing,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0426,2023-933931,College of Science,BS Data Science and Analytics,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0427,2024-572230,College of Commerce and Business Administration,BS Business Administration major in Marketing Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0428,2026-738078,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0429,2022-294642,College of Architecture,BS Architecture,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0430,2026-478200,College of Science,BS Biology major in Molecular Biology and Biotechnology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0431,2026-733399,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0432,2024-899225,College of Science,BS Biology major in Molecular Biology and Biotechnology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0433,2023-363080,Faculty of Pharmacy,BS Medical Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0434,2025-649469,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0435,2024-135571,College of Accountancy,BS Management Accounting,3rd Year,Student,Not Applicable,Yes
+POL-0436,2026-989325,Faculty of Civil Law,Juris Doctor,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0437,2024-316097,Faculty of Arts and Letters,BA Sociology,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0438,2025-807870,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0439,2025-669779,College of Rehabilitation Sciences,BS Speech-Language Pathology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0440,2022-452954,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0441,2026-233090,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0442,2026-842070,Faculty of Arts and Letters,BA Creative Writing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0443,2023-957659,College of Rehabilitation Sciences,BS Physical Therapy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0444,2025-363690,Faculty of Arts and Letters,BA Asian Studies,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0445,2023-210083,College of Commerce and Business Administration,BS Business Administration major in Financial Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0446,2024-278305,Institute of Physical Education and Athletics,BS Fitness and Sports Management,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0447,2026-622394,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0448,2026-186276,College of Nursing,BS Nursing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0449,2022-720785,College of Architecture,BS Architecture,5th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0450,2024-392363,College of Nursing,BS Nursing,3rd Year,Student,Not Applicable,Yes
+POL-0451,2026-953539,College of Accountancy,BS Accountancy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0452,2025-991444,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0453,2023-876293,Institute of Physical Education and Athletics,BS Fitness and Sports Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0454,2026-121380,Faculty of Arts and Letters,BA Creative Writing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0455,2026-791130,College of Architecture,BS Architecture,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0456,2023-125218,Faculty of Arts and Letters,BA English Language Studies,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0457,2025-614946,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0458,2026-188429,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0459,2024-786886,College of Science,BS Microbiology,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0460,2025-414856,Faculty of Pharmacy,BS Medical Technology,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0461,2025-569298,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Student,Not Applicable,Yes
+POL-0462,2025-325767,Faculty of Arts and Letters,BA Literature,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0463,2025-884893,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0464,2023-724473,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0465,2026-365938,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Student,Not Applicable,Yes
+POL-0466,2022-401943,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0467,2026-408920,Faculty of Pharmacy,BS Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0468,2026-375519,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0469,2023-456726,Faculty of Arts and Letters,BA Journalism,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0470,2026-650660,College of Information and Computing Sciences,BS Computer Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0471,2023-521068,Faculty of Engineering,BS Electronics Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0472,2023-574070,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0473,2025-580764,Faculty of Arts and Letters,BA Journalism,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0474,2024-549466,Faculty of Arts and Letters,BA Sociology,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0475,2025-413630,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0476,2026-223288,College of Education,Bachelor of Early Childhood Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0477,2023-188456,Faculty of Engineering,BS Chemical Engineering,4th Year,Student,Not Applicable,Yes
+POL-0478,2024-278182,College of Nursing,BS Nursing,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0479,2024-910250,Faculty of Pharmacy,BS Biochemistry,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0480,2024-722662,Faculty of Engineering,BS Chemical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0481,2024-845378,Faculty of Engineering,BS Chemical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0482,2025-271445,Faculty of Civil Law,Juris Doctor,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0483,2024-471387,Conservatory of Music,Bachelor of Music in Performance major in Violoncello,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0484,2024-548625,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0485,2026-404047,College of Accountancy,BS Accountancy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0486,2024-533845,Faculty of Engineering,BS Electrical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0487,2024-410751,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0488,2024-356922,College of Commerce and Business Administration,BS Business Administration major in Marketing Management,3rd Year,Student,Not Applicable,Yes
+POL-0489,2025-811218,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Student,Not Applicable,Yes
+POL-0490,2026-978795,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0491,2024-885688,Institute of Physical Education and Athletics,BS Fitness and Sports Management,3rd Year,Student,Not Applicable,Yes
+POL-0492,2026-633047,Faculty of Pharmacy,BS Medical Technology,1st Year,Guardian / Parent,Not Applicable,No
+POL-0493,2024-844696,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0494,2025-404732,College of Education,Bachelor of Elementary Education,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0495,2025-750988,College of Science,BS Applied Mathematics major in Actuarial Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0496,2026-244548,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Student,Not Applicable,Yes
+POL-0497,2023-987128,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0498,2026-133375,Faculty of Pharmacy,BS Biochemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0499,2025-821264,Faculty of Engineering,BS Industrial Engineering,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0500,2026-911137,College of Information and Computing Sciences,BS Information Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0501,2025-969765,College of Rehabilitation Sciences,BS Sports Science,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0502,2025-992326,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0503,2026-710674,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0504,2026-795353,College of Information and Computing Sciences,BS Information Systems,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0505,2023-860608,College of Information and Computing Sciences,BS Information Technology,4th Year,Student,Not Applicable,Yes
+POL-0506,2023-150542,College of Science,BS Applied Mathematics major in Actuarial Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0507,2024-714342,College of Education,BS Food Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0508,2026-731890,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0509,2023-118873,College of Information and Computing Sciences,BS Computer Science,4th Year,Guardian / Parent,Not Applicable,No
+POL-0510,2024-416331,Faculty of Arts and Letters,BA Communication,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0511,2024-246886,College of Architecture,BS Architecture,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0512,2023-663543,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0513,2022-952639,College of Architecture,BS Architecture,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0514,2024-654799,College of Commerce and Business Administration,BS Entrepreneurship,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0515,2024-131753,Faculty of Engineering,BS Electronics Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0516,2024-228961,Faculty of Arts and Letters,BA Sociology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0517,2026-384627,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0518,2025-847342,College of Rehabilitation Sciences,BS Speech-Language Pathology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0519,2025-141962,College of Accountancy,BS Accountancy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0520,2026-944012,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0521,2024-198164,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0522,2023-593928,Faculty of Engineering,BS Electronics Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0523,2026-329843,Faculty of Arts and Letters,BA Literature,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0524,2026-517347,College of Nursing,BS Nursing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0525,2024-710479,Faculty of Arts and Letters,BA Journalism,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0526,2025-643550,Faculty of Engineering,BS Industrial Engineering,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0527,2025-189956,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0528,2025-114222,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0529,2024-844097,College of Science,BS Biology major in Molecular Biology and Biotechnology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0530,2023-727052,College of Education,Bachelor of Elementary Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0531,2026-933563,Faculty of Pharmacy,BS Biochemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0532,2026-417521,Institute of Physical Education and Athletics,BS Fitness and Sports Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0533,2025-284144,Faculty of Engineering,BS Chemical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0534,2025-869213,Faculty of Pharmacy,BS Biochemistry,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0535,2023-876760,College of Accountancy,BS Management Accounting,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0536,2025-211969,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,Yes
+POL-0537,2025-179861,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0538,2025-955598,Faculty of Arts and Letters,BA Journalism,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0539,2024-511071,Faculty of Arts and Letters,BA History,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0540,2024-229741,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0541,2026-699447,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0542,2026-177653,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0543,2025-438772,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0544,2025-415900,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0545,2023-625846,Faculty of Arts and Letters,BA Political Science,4th Year,Guardian / Parent,Not Applicable,No
+POL-0546,2024-742709,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,3rd Year,Student,Not Applicable,Yes
+POL-0547,2025-702439,Faculty of Engineering,BS Electronics Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0548,2026-317182,College of Architecture,BS Architecture,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0549,2024-898985,College of Science,BS Microbiology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0550,2025-485733,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0551,2026-840642,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,1st Year,Guardian / Parent,Not Applicable,No
+POL-0552,2024-783986,Faculty of Arts and Letters,BA Philosophy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0553,2023-361945,Faculty of Arts and Letters,BA Creative Writing,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0554,2025-818874,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0555,2025-993788,College of Accountancy,BS Accountancy,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0556,2025-770121,College of Commerce and Business Administration,BS Business Administration major in Financial Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0557,2024-454983,College of Education,Bachelor of Elementary Education,3rd Year,Student,Not Applicable,Yes
+POL-0558,2023-303197,College of Information and Computing Sciences,BS Information Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0559,2026-606717,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0560,2023-765191,College of Information and Computing Sciences,BS Information Technology,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0561,2024-617338,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0562,2025-502548,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0563,2025-623799,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0564,2023-836051,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0565,2023-820519,Faculty of Pharmacy,BS Pharmacy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0566,2025-624414,Faculty of Pharmacy,BS Biochemistry,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0567,2024-314906,College of Science,BS Biology major in Medical Biology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0568,2024-449783,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0569,2023-546415,Faculty of Engineering,BS Electrical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0570,2023-887365,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0571,2023-453971,Faculty of Engineering,BS Mechanical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0572,2025-579466,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0573,2025-738602,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0574,2026-306953,College of Science,BS Biology major in Environmental Biology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0575,2026-974794,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0576,2023-225548,College of Information and Computing Sciences,BS Information Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0577,2025-552860,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0578,2025-326536,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Student,Not Applicable,Yes
+POL-0579,2025-328931,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0580,2023-243725,Faculty of Engineering,BS Industrial Engineering,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0581,2023-736804,College of Information and Computing Sciences,BS Information Systems,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0582,2024-597001,College of Information and Computing Sciences,BS Computer Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0583,2025-151392,Faculty of Arts and Letters,BA Creative Writing,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0584,2024-990850,Faculty of Engineering,BS Electronics Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0585,2025-291816,Senior High School,STEM Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0586,2025-259234,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0587,2026-991030,Faculty of Arts and Letters,BA Communication,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0588,2026-579275,Faculty of Engineering,BS Chemical Engineering,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0589,2026-465186,Faculty of Arts and Letters,BA Philosophy,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0590,2023-573099,College of Accountancy,BS Management Accounting,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0591,2025-775989,Senior High School,HUMSS Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0592,2026-124131,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0593,2023-179794,College of Education,Bachelor of Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0594,2023-355853,Conservatory of Music,Bachelor of Music in Performance major in Piano,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0595,2023-238767,College of Accountancy,BS Accountancy,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0596,2024-690433,College of Commerce and Business Administration,BS Business Administration major in Business Economics,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0597,2025-683737,Institute of Physical Education and Athletics,BS Fitness and Sports Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0598,2026-221699,Faculty of Pharmacy,BS Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0599,2026-674011,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0600,2023-722696,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0601,2025-941462,College of Information and Computing Sciences,BS Information Systems,2nd Year,Student,Not Applicable,Yes
+POL-0602,2024-167625,College of Science,BS Data Science and Analytics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0603,2025-861938,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0604,2024-417960,College of Rehabilitation Sciences,BS Sports Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0605,2025-998405,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Pending,Yes
+POL-0606,2026-636272,College of Science,BS Biology major in Molecular Biology and Biotechnology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0607,2024-395901,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0608,2026-249177,Faculty of Arts and Letters,BA Political Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0609,2026-724154,College of Rehabilitation Sciences,BS Occupational Therapy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0610,2025-602806,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0611,2023-707426,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0612,2026-976728,Faculty of Pharmacy,BS Pharmacy,1st Year,Student,Not Applicable,Yes
+POL-0613,2025-320633,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0614,2025-216429,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,No
+POL-0615,2025-281943,College of Commerce and Business Administration,BS Business Administration major in Financial Management,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0616,2024-957928,College of Rehabilitation Sciences,BS Sports Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0617,2026-650142,College of Science,BS Chemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0618,2023-589508,Faculty of Engineering,BS Chemical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0619,2026-433536,Faculty of Arts and Letters,BA English Language Studies,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0620,2026-167883,College of Accountancy,BS Accounting Information System,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0621,2025-349520,College of Science,BS Data Science and Analytics,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0622,2023-582537,College of Information and Computing Sciences,BS Information Systems,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0623,2025-961518,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0624,2024-981991,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0625,2025-571178,Senior High School,ABM Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0626,2025-858423,Faculty of Engineering,BS Chemical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0627,2024-302018,College of Science,BS Biology major in Medical Biology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0628,2024-132600,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0629,2026-892731,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0630,2026-397413,College of Science,BS Applied Physics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0631,2026-275251,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0632,2024-522599,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0633,2026-543314,College of Accountancy,BS Accounting Information System,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0634,2026-274275,Faculty of Engineering,BS Mechanical Engineering,1st Year,Guardian / Parent,Not Applicable,Pending
+POL-0635,2023-680912,College of Accountancy,BS Accountancy,4th Year,Student,Not Applicable,Yes
+POL-0636,2023-452747,Faculty of Arts and Letters,BA Journalism,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0637,2026-606313,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0638,2025-478075,Institute of Physical Education and Athletics,BS Fitness and Sports Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0639,2023-234304,College of Science,BS Biology major in Environmental Biology,4th Year,Student,Not Applicable,Yes
+POL-0640,2023-683897,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0641,2024-930577,College of Rehabilitation Sciences,BS Physical Therapy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0642,2025-234265,College of Science,BS Microbiology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0643,2026-510622,College of Accountancy,BS Accountancy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0644,2026-868953,College of Commerce and Business Administration,BS Business Administration major in Financial Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0645,2026-999451,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0646,2026-706729,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0647,2024-715600,College of Accountancy,BS Accountancy,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0648,2024-727554,College of Information and Computing Sciences,BS Information Systems,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0649,2022-606821,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,5th Year,Student,Not Applicable,Yes
+POL-0650,2025-524612,College of Accountancy,BS Management Accounting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0651,2026-320164,Faculty of Engineering,BS Mechanical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0652,2025-300234,Senior High School,Health-Allied Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0653,2025-355241,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0654,2023-818515,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0655,2024-238220,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0656,2025-922042,Faculty of Engineering,BS Electrical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0657,2026-241322,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0658,2023-922618,College of Education,BS Nutrition and Dietetics,4th Year,Student,Not Applicable,Yes
+POL-0659,2024-190685,Conservatory of Music,Bachelor of Music in Performance major in Violin,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0660,2025-588647,Faculty of Engineering,BS Mechanical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0661,2026-616460,College of Commerce and Business Administration,BS Business Administration major in Business Economics,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0662,2026-685731,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0663,2023-555152,Faculty of Arts and Letters,BA Sociology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0664,2023-650792,College of Architecture,BS Architecture,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0665,2024-769400,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0666,2024-770939,College of Rehabilitation Sciences,BS Occupational Therapy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0667,2026-938422,College of Science,BS Biology major in Environmental Biology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0668,2025-935251,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0669,2025-880312,College of Education,BS Nutrition and Dietetics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0670,2025-219501,Faculty of Engineering,BS Electronics Engineering,2nd Year,Student,Not Applicable,Yes
+POL-0671,2023-657275,Faculty of Arts and Letters,BA Communication,4th Year,Guardian / Parent,Not Applicable,Pending
+POL-0672,2026-846299,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Student,Not Applicable,Yes
+POL-0673,2025-176032,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0674,2026-199675,Faculty of Pharmacy,BS Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0675,2023-363642,Conservatory of Music,Bachelor of Music in Performance major in French Horn,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0676,2026-728371,Faculty of Engineering,BS Electrical Engineering,1st Year,Student,Not Applicable,Yes
+POL-0677,2026-953332,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0678,2025-311205,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0679,2024-526818,Faculty of Arts and Letters,BA Journalism,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0680,2026-227160,Faculty of Engineering,BS Electrical Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0681,2024-522209,College of Architecture,BS Architecture,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0682,2026-810915,Faculty of Civil Law,Juris Doctor,1st Year,Student,Not Applicable,Yes
+POL-0683,2023-307092,College of Accountancy,BS Accounting Information System,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0684,2026-656007,College of Fine Arts and Design,BS Interior Design,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0685,2025-671987,Faculty of Pharmacy,BS Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0686,2025-788251,Faculty of Engineering,BS Industrial Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0687,2025-977863,Faculty of Engineering,BS Civil Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0688,2026-926798,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0689,2024-187790,College of Science,BS Biology major in Molecular Biology and Biotechnology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0690,2025-278004,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0691,2026-307412,College of Commerce and Business Administration,BS Business Administration major in Business Economics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0692,2026-248116,Senior High School,HUMSS Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0693,2025-922532,College of Commerce and Business Administration,BS Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0694,2026-159162,College of Education,Bachelor of Special Needs Education major in Early Childhood Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0695,2026-162233,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0696,2024-110274,College of Information and Computing Sciences,BS Information Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0697,2025-178691,College of Rehabilitation Sciences,BS Sports Science,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0698,2026-302354,Conservatory of Music,Bachelor of Music in Performance major in Percussion,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0699,2024-837360,Faculty of Pharmacy,BS Biochemistry,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0700,2025-518058,College of Education,BS Nutrition and Dietetics,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0701,2024-451562,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0702,2023-451222,College of Education,Bachelor of Library and Information Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0703,2025-338513,Faculty of Arts and Letters,BA Sociology,2nd Year,Student,Not Applicable,Yes
+POL-0704,2026-242816,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0705,2023-148776,College of Commerce and Business Administration,BS Business Administration major in Business Economics,4th Year,Student,Not Applicable,Yes
+POL-0706,2024-963441,Faculty of Medicine and Surgery,Doctor of Medicine,3rd Year,Student,Not Applicable,Yes
+POL-0707,2024-398326,College of Science,BS Chemistry,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0708,2025-943934,College of Science,BS Applied Mathematics major in Actuarial Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0709,2024-740046,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0710,2026-669201,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0711,2026-343549,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0712,2025-399139,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0713,2026-271377,College of Science,BS Applied Mathematics major in Actuarial Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0714,2025-215989,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0715,2023-484116,College of Science,BS Applied Physics,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0716,2024-138661,Faculty of Arts and Letters,BA Legal Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0717,2026-134741,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),1st Year,Student,Not Applicable,Yes
+POL-0718,2025-519488,Faculty of Arts and Letters,BA Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0719,2026-465217,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0720,2025-233127,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0721,2026-248610,College of Information and Computing Sciences,BS Information Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0722,2025-456302,College of Fine Arts and Design,BS Interior Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0723,2025-867100,College of Accountancy,BS Accountancy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0724,2025-798685,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0725,2023-149264,Faculty of Arts and Letters,BA Sociology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0726,2024-308534,College of Accountancy,BS Management Accounting,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0727,2026-822046,College of Commerce and Business Administration,BS Business Administration major in Business Economics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0728,2022-643720,College of Architecture,BS Architecture,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0729,2023-739685,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0730,2023-136163,College of Information and Computing Sciences,BS Information Systems,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0731,2025-103927,College of Education,BS Nutrition and Dietetics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0732,2025-843427,College of Architecture,BS Architecture,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0733,2026-945418,Faculty of Arts and Letters,BA Communication,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0734,2023-617969,Faculty of Engineering,BS Industrial Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0735,2026-359486,College of Architecture,BS Architecture,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0736,2024-598088,Faculty of Pharmacy,BS Biochemistry,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0737,2025-620975,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,Yes
+POL-0738,2026-583365,College of Education,Bachelor of Early Childhood Education,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0739,2023-767436,Faculty of Engineering,BS Industrial Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0740,2023-177087,Faculty of Engineering,BS Electronics Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0741,2026-982946,College of Accountancy,BS Accountancy,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0742,2025-973499,Faculty of Arts and Letters,BA Behavioral Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0743,2024-867174,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0744,2025-836121,College of Accountancy,BS Management Accounting,2nd Year,Student,Not Applicable,Yes
+POL-0745,2025-585271,College of Information and Computing Sciences,BS Computer Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0746,2024-269282,College of Information and Computing Sciences,BS Information Technology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0747,2023-519291,Faculty of Engineering,BS Chemical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0748,2024-251257,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0749,2026-429779,College of Science,BS Biology major in Medical Biology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0750,2026-503671,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0751,2025-745594,College of Commerce and Business Administration,BS Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0752,2023-741915,College of Education,Bachelor of Elementary Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0753,2025-893846,College of Commerce and Business Administration,BS Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0754,2025-651167,College of Information and Computing Sciences,BS Information Systems,2nd Year,Student,Not Applicable,Yes
+POL-0755,2024-560677,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0756,2026-707294,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0757,2023-828854,College of Education,Bachelor of Early Childhood Education,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0758,2025-104004,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0759,2024-112982,College of Accountancy,BS Accountancy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0760,2025-549430,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0761,2024-269901,Institute of Physical Education and Athletics,BS Fitness and Sports Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0762,2023-226161,Faculty of Arts and Letters,BA Economics,4th Year,Student,Not Applicable,Yes
+POL-0763,2024-677494,College of Accountancy,BS Accountancy,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0764,2025-837829,Faculty of Arts and Letters,BA Journalism,2nd Year,Student,Not Applicable,Yes
+POL-0765,2026-391444,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0766,2026-130248,College of Accountancy,BS Accounting Information System,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0767,2024-271654,Faculty of Arts and Letters,BA Communication,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0768,2026-478949,College of Accountancy,BS Accountancy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0769,2024-417470,Faculty of Arts and Letters,BA History,3rd Year,Student,Not Applicable,Yes
+POL-0770,2025-542409,Faculty of Pharmacy,BS Pharmacy,2nd Year,Student,Not Applicable,Yes
+POL-0771,2025-780664,College of Commerce and Business Administration,BS Business Administration major in Financial Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0772,2023-501454,Faculty of Medicine and Surgery,Doctor of Medicine,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0773,2023-402040,Conservatory of Music,Bachelor of Music in Performance major in French Horn,4th Year,Student,Not Applicable,Yes
+POL-0774,2026-524154,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0775,2026-825325,College of Accountancy,BS Accounting Information System,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0776,2024-492796,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0777,2026-881248,Faculty of Pharmacy,BS Medical Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0778,2026-394087,Faculty of Arts and Letters,BA Behavioral Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0779,2025-227597,College of Science,BS Applied Mathematics major in Actuarial Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0780,2024-938500,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0781,2023-621233,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0782,2025-723909,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0783,2026-268612,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0784,2025-416214,College of Nursing,BS Nursing,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0785,2025-363104,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0786,2026-839595,Faculty of Engineering,BS Industrial Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0787,2024-552695,College of Science,BS Data Science and Analytics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0788,2024-630662,College of Education,Bachelor of Early Childhood Education,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0789,2026-129580,College of Science,BS Psychology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0790,2025-369612,College of Nursing,BS Nursing,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0791,2024-420685,Faculty of Civil Law,Juris Doctor,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0792,2024-710148,Faculty of Engineering,BS Electronics Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0793,2024-411593,College of Education,Bachelor of Elementary Education,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0794,2025-627751,College of Architecture,BS Architecture,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0795,2024-434963,College of Accountancy,BS Management Accounting,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0796,2023-881192,Faculty of Engineering,BS Electrical Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0797,2026-753186,College of Accountancy,BS Management Accounting,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0798,2026-573587,Faculty of Arts and Letters,BA English Language Studies,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0799,2023-224837,College of Rehabilitation Sciences,BS Physical Therapy,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0800,2023-879648,Institute of Physical Education and Athletics,BS Fitness and Sports Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0801,2024-282410,College of Rehabilitation Sciences,BS Speech-Language Pathology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0802,2025-950076,College of Education,Bachelor of Library and Information Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0803,2025-224458,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0804,2024-125509,Conservatory of Music,Bachelor of Music in Performance major in Piano,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0805,2026-167303,Faculty of Arts and Letters,BA Political Science,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0806,2026-683167,Faculty of Arts and Letters,BA History,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0807,2023-571081,Faculty of Pharmacy,BS Medical Technology,4th Year,Student,Not Applicable,Yes
+POL-0808,2025-831256,Faculty of Arts and Letters,BA Philosophy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0809,2026-555377,College of Information and Computing Sciences,BS Information Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0810,2025-220579,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0811,2026-369561,College of Accountancy,BS Accounting Information System,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0812,2026-808108,College of Accountancy,BS Accountancy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0813,2026-874690,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0814,2026-709806,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Student,Not Applicable,Yes
+POL-0815,2023-485151,Faculty of Arts and Letters,BA Behavioral Science,4th Year,Student,Not Applicable,Yes
+POL-0816,2025-911214,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0817,2026-235983,Senior High School,Health-Allied Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0818,2025-605746,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0819,2026-636615,Faculty of Pharmacy,BS Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0820,2025-136388,College of Commerce and Business Administration,BS Business Administration major in Business Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0821,2025-729370,College of Architecture,BS Architecture,2nd Year,Student,Not Applicable,Yes
+POL-0822,2025-133441,Conservatory of Music,Bachelor of Music in Performance major in Trombone,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0823,2024-127047,College of Education,BS Nutrition and Dietetics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0824,2023-366026,Faculty of Pharmacy,BS Biochemistry,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0825,2023-171007,College of Tourism and Hospitality Management,BS Tourism Management major in Cultural Heritage Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0826,2025-413860,College of Accountancy,BS Management Accounting,2nd Year,Student,Not Applicable,Yes
+POL-0827,2025-182761,Conservatory of Music,Bachelor of Music in Performance major in Bassoon,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0828,2024-534867,College of Commerce and Business Administration,BS Business Administration major in Marketing Management,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0829,2025-552956,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0830,2024-437540,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0831,2025-597404,College of Nursing,BS Nursing,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0832,2025-355225,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0833,2024-913460,Faculty of Engineering,BS Electrical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0834,2024-296805,Faculty of Pharmacy,BS Pharmacy,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0835,2024-655691,College of Rehabilitation Sciences,BS Speech-Language Pathology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0836,2026-548537,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Student,Not Applicable,Yes
+POL-0837,2026-649022,College of Science,BS Biology major in Molecular Biology and Biotechnology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0838,2025-745351,Senior High School,STEM Strand,SHS Grade 12,Scholarship / Sponsor,Yes,Yes
+POL-0839,2025-868782,Faculty of Engineering,BS Electrical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0840,2024-100578,College of Information and Computing Sciences,BS Information Systems,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0841,2025-610398,College of Accountancy,BS Accountancy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0842,2026-713235,College of Science,BS Chemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0843,2023-736540,College of Information and Computing Sciences,BS Information Systems,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0844,2024-927018,Faculty of Engineering,BS Electrical Engineering,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0845,2026-828862,College of Architecture,BS Architecture,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0846,2025-857635,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0847,2025-992208,Faculty of Engineering,BS Chemical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0848,2026-440534,Faculty of Pharmacy,BS Medical Technology,1st Year,Student,Not Applicable,Yes
+POL-0849,2025-980985,Faculty of Arts and Letters,BA Philosophy,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0850,2026-664947,Senior High School,STEM Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0851,2023-741198,Faculty of Arts and Letters,BA Literature,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0852,2026-632959,Faculty of Civil Law,Juris Doctor,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0853,2024-899915,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0854,2026-302723,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0855,2025-245163,Faculty of Civil Law,Juris Doctor,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0856,2023-682075,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0857,2025-352336,College of Rehabilitation Sciences,BS Speech-Language Pathology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0858,2025-582429,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Pending
+POL-0859,2024-569677,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0860,2025-899450,College of Information and Computing Sciences,BS Information Technology,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0861,2023-807173,College of Rehabilitation Sciences,BS Occupational Therapy,4th Year,Guardian / Parent,Not Applicable,No
+POL-0862,2025-302020,College of Rehabilitation Sciences,BS Sports Science,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0863,2024-309803,College of Science,BS Biology major in Environmental Biology,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0864,2025-376346,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0865,2026-838094,Faculty of Arts and Letters,BA Behavioral Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0866,2025-166340,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0867,2024-461528,College of Tourism and Hospitality Management,BS Tourism Management major in Travel Operation and Service Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0868,2025-820641,College of Science,BS Psychology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0869,2025-801421,Faculty of Arts and Letters,BA Literature,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0870,2025-522692,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,No
+POL-0871,2026-610508,College of Rehabilitation Sciences,BS Occupational Therapy,1st Year,Student,Not Applicable,Yes
+POL-0872,2023-314778,College of Accountancy,BS Management Accounting,4th Year,Student,Not Applicable,Yes
+POL-0873,2026-103781,Senior High School,ABM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0874,2026-795080,Faculty of Engineering,BS Electronics Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0875,2026-651229,College of Rehabilitation Sciences,BS Occupational Therapy,1st Year,Student,Not Applicable,Yes
+POL-0876,2026-459970,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0877,2024-924787,Faculty of Engineering,BS Civil Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0878,2024-417421,College of Education,BS Food Technology,3rd Year,Student,Not Applicable,Yes
+POL-0879,2025-243764,College of Nursing,BS Nursing,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0880,2026-232970,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Student,Not Applicable,Yes
+POL-0881,2024-798067,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0882,2024-896646,College of Nursing,BS Nursing,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0883,2026-270791,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0884,2025-638972,College of Fine Arts and Design,BS Interior Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0885,2023-155630,Faculty of Arts and Letters,BA Creative Writing,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0886,2025-824091,Faculty of Engineering,BS Civil Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0887,2023-127188,Faculty of Engineering,BS Industrial Engineering,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0888,2024-146624,Faculty of Arts and Letters,BA English Language Studies,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0889,2026-450400,Faculty of Arts and Letters,BA Creative Writing,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0890,2026-367596,Faculty of Pharmacy,BS Pharmacy major in Clinical Pharmacy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0891,2025-282834,Faculty of Engineering,BS Electronics Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0892,2026-242677,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0893,2026-151561,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0894,2024-901013,Faculty of Arts and Letters,BA History,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0895,2026-477829,College of Science,BS Biology major in Environmental Biology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0896,2025-441998,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0897,2025-649742,College of Commerce and Business Administration,BS Entrepreneurship,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0898,2023-435939,Faculty of Civil Law,Juris Doctor,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0899,2024-889551,Faculty of Arts and Letters,BA Economics,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0900,2024-991569,College of Information and Computing Sciences,BS Computer Science,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0901,2025-784989,College of Fine Arts and Design,Bachelor of Fine Arts major in Industrial Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0902,2025-645341,College of Commerce and Business Administration,BS Business Administration major in Business Economics,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0903,2025-313571,College of Accountancy,BS Accounting Information System,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0904,2026-313942,College of Information and Computing Sciences,BS Information Systems,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0905,2026-633343,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0906,2026-770962,Faculty of Pharmacy,BS Biochemistry,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0907,2026-988345,College of Information and Computing Sciences,BS Information Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0908,2026-694710,Faculty of Arts and Letters,BA Legal Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0909,2024-893667,College of Commerce and Business Administration,BS Business Administration major in Financial Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0910,2023-961963,College of Education,BS Nutrition and Dietetics,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0911,2024-908012,College of Science,BS Psychology,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0912,2025-829218,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0913,2026-609764,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0914,2025-750074,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0915,2025-647258,Senior High School,Health-Allied Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0916,2025-589789,Senior High School,STEM Strand,SHS Grade 12,Guardian / Parent,Not Applicable,Yes
+POL-0917,2022-942650,College of Architecture,BS Architecture,5th Year,Guardian / Parent,Not Applicable,Yes
+POL-0918,2026-621237,Faculty of Arts and Letters,BA Legal Management,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0919,2024-329515,College of Education,Bachelor of Elementary Education,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0920,2026-124410,Faculty of Medicine and Surgery,Doctor of Medicine,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0921,2024-870846,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0922,2026-745317,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0923,2025-872114,College of Nursing,BS Nursing,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0924,2025-176372,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0925,2025-518142,Faculty of Arts and Letters,BA Legal Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0926,2023-350332,College of Commerce and Business Administration,BS Business Administration major in Financial Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0927,2025-989358,Faculty of Arts and Letters,BA Behavioral Science,2nd Year,Student,Not Applicable,Yes
+POL-0928,2026-323821,College of Tourism and Hospitality Management,BS Hospitality Management major in Hospitality Leadership,1st Year,Guardian / Parent,Not Applicable,Pending
+POL-0929,2025-363376,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0930,2023-460644,College of Rehabilitation Sciences,BS Speech-Language Pathology,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0931,2023-419802,College of Education,BS Nutrition and Dietetics,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0932,2024-828158,Faculty of Engineering,BS Electrical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0933,2023-542256,Faculty of Engineering,BS Industrial Engineering,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0934,2023-420805,College of Science,BS Microbiology,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0935,2023-574930,College of Science,BS Biology major in Molecular Biology and Biotechnology,4th Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0936,2025-215094,Faculty of Civil Law,Juris Doctor,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0937,2026-299402,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0938,2024-238169,Faculty of Arts and Letters,BA Philosophy,3rd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0939,2025-684020,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0940,2026-346141,Faculty of Arts and Letters,BA Asian Studies,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0941,2026-381149,College of Commerce and Business Administration,BS Business Administration major in Business Economics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0942,2024-241702,College of Tourism and Hospitality Management,BS Hospitality Management major in Culinary Entrepreneurship,3rd Year,Student,Not Applicable,Yes
+POL-0943,2023-942115,Faculty of Arts and Letters,BA Legal Management,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0944,2024-223800,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Student,Not Applicable,Yes
+POL-0945,2025-487796,College of Fine Arts and Design,BS Interior Design,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0946,2024-351843,College of Commerce and Business Administration,BS Business Administration major in Business Economics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0947,2024-196277,Institute of Physical Education and Athletics,BS Fitness and Sports Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0948,2026-430831,College of Tourism and Hospitality Management,BS Tourism Management major in Recreation and Leisure Management,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0949,2026-822875,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0950,2024-480732,Faculty of Engineering,BS Mechanical Engineering,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0951,2025-356961,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0952,2025-987100,College of Commerce and Business Administration,BS Business Administration major in Financial Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0953,2023-421391,College of Commerce and Business Administration,BS Business Administration major in Business Economics,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0954,2024-163536,Faculty of Arts and Letters,BA Legal Management,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0955,2025-436672,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0956,2025-165926,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0957,2025-944082,College of Science,BS Biology major in Environmental Biology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0958,2025-336819,College of Information and Computing Sciences,BS Information Systems,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0959,2023-704905,College of Information and Computing Sciences,BS Computer Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0960,2026-829040,College of Information and Computing Sciences,BS Information Technology,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0961,2025-125397,Faculty of Medicine and Surgery,Doctor of Medicine,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0962,2024-391711,College of Fine Arts and Design,BS Interior Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0963,2025-658101,Faculty of Arts and Letters,BA Communication,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0964,2026-283320,Faculty of Arts and Letters,BA Philosophy,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0965,2026-999136,Senior High School,HUMSS Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0966,2026-957635,College of Information and Computing Sciences,BS Computer Science,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0967,2025-745729,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0968,2023-517263,Faculty of Arts and Letters,BA Political Science,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0969,2025-479406,Faculty of Medicine and Surgery,BS Basic Human Studies (LEAPMed),2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0970,2026-329295,Faculty of Civil Law,Juris Doctor,1st Year,Student,Not Applicable,Yes
+POL-0971,2025-564273,College of Commerce and Business Administration,BS Business Administration major in Human Resource Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0972,2025-658072,College of Accountancy,BS Management Accounting,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0973,2026-220146,Faculty of Arts and Letters,BA Political Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0974,2025-829262,Senior High School,HUMSS Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0975,2024-436931,College of Education,Bachelor of Early Childhood Education,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0976,2023-723332,College of Nursing,BS Nursing,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0977,2025-832163,College of Fine Arts and Design,Bachelor of Fine Arts major in Painting,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0978,2025-260271,Faculty of Engineering,BS Mechanical Engineering,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0979,2025-448405,College of Information and Computing Sciences,BS Computer Science,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0980,2025-878308,Faculty of Arts and Letters,BA Legal Management,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0981,2026-158702,Senior High School,Health-Allied Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-0982,2024-772503,College of Science,BS Applied Physics,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0983,2026-686888,College of Rehabilitation Sciences,BS Sports Science,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0984,2024-732890,College of Fine Arts and Design,BS Interior Design,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0985,2025-503681,Faculty of Arts and Letters,BA Asian Studies,2nd Year,Student,Not Applicable,Yes
+POL-0986,2025-818484,Senior High School,ABM Strand,SHS Grade 12,Guardian / Parent,Yes,Yes
+POL-0987,2026-837880,Faculty of Engineering,BS Chemical Engineering,1st Year,Student,Not Applicable,Yes
+POL-0988,2024-271796,College of Architecture,BS Architecture,3rd Year,Guardian / Parent,Not Applicable,Yes
+POL-0989,2026-893547,Faculty of Engineering,BS Civil Engineering,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0990,2025-888171,College of Science,BS Microbiology,2nd Year,Guardian / Parent,Not Applicable,Yes
+POL-0991,2023-963123,Faculty of Pharmacy,BS Medical Technology,4th Year,Guardian / Parent,Not Applicable,Yes
+POL-0992,2024-162045,College of Science,BS Applied Physics,3rd Year,Student,Not Applicable,Yes
+POL-0993,2026-952224,College of Science,BS Applied Physics,1st Year,Guardian / Parent,Not Applicable,Yes
+POL-0994,2025-216511,Faculty of Civil Law,Juris Doctor,2nd Year,Student,Not Applicable,Yes
+POL-0995,2026-402298,Senior High School,HUMSS Strand,SHS Grade 11,Scholarship / Sponsor,Yes,Yes
+POL-0996,2025-269823,College of Fine Arts and Design,Bachelor of Fine Arts major in Advertising Arts,2nd Year,Student,Not Applicable,Yes
+POL-0997,2026-615665,Faculty of Pharmacy,BS Medical Technology,1st Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0998,2025-620592,College of Accountancy,BS Accountancy,2nd Year,Scholarship / Sponsor,Not Applicable,Yes
+POL-0999,2026-687366,Senior High School,STEM Strand,SHS Grade 11,Guardian / Parent,Yes,Yes
+POL-1000,2025-434798,College of Commerce and Business Administration,BS Business Administration major in Business Economics,2nd Year,Guardian / Parent,Not Applicable,Yes

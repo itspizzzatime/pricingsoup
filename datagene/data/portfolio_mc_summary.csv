@@ -1,0 +1,2 @@
+Insurable_Students,Total_Gross_Premium_PHP,Expected_Net_Claims_PHP,P95_Net_Claims_PHP,P99_Net_Claims_PHP,Expected_MLR_Pct,P95_MLR_Pct,P99_MLR_Pct,TVaR99_MLR_Pct,Prob_MLR_Exceeds_85Pct,Prob_MLR_Exceeds_100Pct
+9615,117508005.8,90130447.52,92633774.88,93587556.17,76.7,78.83,79.64,80.07,0.0,0.0

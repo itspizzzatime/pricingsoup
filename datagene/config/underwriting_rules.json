@@ -1,0 +1,170 @@
+{
+  "linked_bmi_conditions": [
+    "Diabetes",
+    "Hypertension",
+    "High Cholesterol",
+    "Mild Intermittent Asthma",
+    "Moderate Asthma",
+    "Severe Chronic Respiratory Disease",
+    "Cardiovascular Disease"
+  ],
+  "valid_conditions": [
+    "None",
+    "Resolved Acute Hospitalization",
+    "Allergic Rhinitis",
+    "Mild Intermittent Asthma",
+    "Iron-Deficiency Anemia",
+    "GERD",
+    "Tuberculosis",
+    "Recurrent Non-Chronic Consultations",
+    "High Cholesterol",
+    "Hypertension",
+    "Moderate Asthma",
+    "Mild-Moderate Congenital Disorder",
+    "Mental Health Condition",
+    "Diabetes",
+    "Cancer",
+    "Severe Chronic Respiratory Disease",
+    "Severe Congenital Disorder",
+    "Cardiovascular Disease",
+    "Severe Liver Disease",
+    "Chronic Kidney Disease"
+  ],
+  "condition_scores": {
+    "None": {
+      "default": 1
+    },
+    "Resolved Acute Hospitalization": {
+      "default": 1
+    },
+    "Allergic Rhinitis": {
+      "default": 2
+    },
+    "Mild Intermittent Asthma": {
+      "default": 2
+    },
+    "Iron-Deficiency Anemia": {
+      "remission": 1,
+      "uncontrolled": 4,
+      "default": 2
+    },
+    "GERD": {
+      "uncontrolled": 4,
+      "default": 2
+    },
+    "Tuberculosis": {
+      "remission_or_2plus_yrs": 2,
+      "uncontrolled": 9,
+      "default": 4
+    },
+    "Recurrent Non-Chronic Consultations": {
+      "default": 3
+    },
+    "High Cholesterol": {
+      "uncontrolled": 6,
+      "default": 3
+    },
+    "Hypertension": {
+      "uncontrolled": 6,
+      "default": 4
+    },
+    "Moderate Asthma": {
+      "uncontrolled": 6,
+      "default": 4
+    },
+    "Mild-Moderate Congenital Disorder": {
+      "default": 4
+    },
+    "Mental Health Condition": {
+      "remission": 2,
+      "uncontrolled": 9,
+      "default": 4
+    },
+    "Diabetes": {
+      "uncontrolled": 9,
+      "default": 6
+    },
+    "Cancer": {
+      "remission_gt5_yrs": 4,
+      "remission": 6,
+      "default": 16
+    },
+    "Severe Chronic Respiratory Disease": {
+      "uncontrolled": 12,
+      "default": 9
+    },
+    "Severe Congenital Disorder": {
+      "uncontrolled": 12,
+      "default": 9
+    },
+    "Cardiovascular Disease": {
+      "uncontrolled": 12,
+      "default": 9
+    },
+    "Severe Liver Disease": {
+      "uncontrolled": 12,
+      "default": 9
+    },
+    "Chronic Kidney Disease": {
+      "uncontrolled": 16,
+      "default": 12
+    }
+  },
+  "bmi_scoring": {
+    "upper_bounds": [16.0,18.5,25.0,30.0,35.0,40.0],
+    "scores": [
+      4,
+      2,
+      1,
+      2,
+      4,
+      6
+    ],
+    "default_score": 9,
+    "standalone_bmi_cap": 5,
+    "linked_bmi_weight": 0.1,
+    "default_secondary_weight": 0.25,
+    "audit_flag_min_bmi": 16.0,
+    "audit_flag_max_bmi": 30.0
+  },
+  "lifestyle_maps": {
+    "tobacco_score": {
+      "None": 1,
+      "Occasional / Light": 2,
+      "Current Regular Smoker / Vaper": 4
+    },
+    "tobacco_code": {
+      "None": 0,
+      "Occasional / Light": 1,
+      "Current Regular Smoker / Vaper": 2
+    },
+    "alcohol_score": {
+      "None": 1,
+      "Occasional / Social": 1,
+      "Regular / Heavy": 6
+    },
+    "narcotics_score": {
+      "No": 1,
+      "Yes": 12
+    }
+  },
+  "composite_scoring": {
+    "max_s_med": 16.0,
+    "state_upper_bounds": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "state_labels": {
+      "1": "Low (R1)",
+      "2": "Moderate (R2)",
+      "3": "High (R3)",
+      "4": "Critical (R4)"
+    },
+    "insurable_states": [
+      1,
+      2,
+      3
+    ]
+  }
+}

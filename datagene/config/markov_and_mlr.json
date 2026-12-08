@@ -1,0 +1,134 @@
+{
+  "random_seed": 2026,
+  "required_stage1_columns": [
+    "BMI",
+    "S_med",
+    "Initial_State_Code",
+    "Initial_State_S0",
+    "Biometric_Verify_Flag",
+    "Sex_Female",
+    "MaintMed_Flag",
+    "Tob_Code",
+    "Insurable_Eligible"
+  ],
+  "state_order": [
+    "Low (R1)",
+    "Moderate (R2)",
+    "High (R3)",
+    "Critical (R4)"
+  ],
+  "insurable_state_order": [
+    "Low (R1)",
+    "Moderate (R2)",
+    "High (R3)"
+  ],
+  "mlr": {
+    "features": [
+      "Age",
+      "Sex_Female",
+      "BMI",
+      "S_med",
+      "Prior_1Yr_Outpatient_Consults",
+      "Prior_2Yr_Hospitalizations",
+      "MaintMed_Flag",
+      "Tob_Code"
+    ],
+    "component_split": {
+      "enabled": true,
+      "fallback_to_total_if_missing": true,
+      "routine_annual_columns": [
+        "Annual_Outpatient_Claim_PHP",
+        "Annual_Pharmacy_Claim_PHP"
+      ],
+      "inpatient_annual_columns": [
+        "Annual_Inpatient_Claim_PHP"
+      ],
+      "routine_features": [
+        "Age",
+        "Sex_Female",
+        "BMI",
+        "S_med",
+        "Prior_1Yr_Outpatient_Consults",
+        "Prior_2Yr_Hospitalizations",
+        "MaintMed_Flag",
+        "Tob_Code"
+      ],
+      "inpatient_features": [
+        "Age",
+        "Sex_Female",
+        "BMI",
+        "S_med",
+        "Prior_2Yr_Hospitalizations",
+        "Tob_Code"
+      ]
+    },
+    "catastrophic_r4_proxy_mult": 2.5,
+    "state_smed_bounds": {
+      "1": [
+        0.0,
+        2.99
+      ],
+      "2": [
+        3.0,
+        5.99
+      ],
+      "3": [
+        6.0,
+        11.99
+      ]
+    },
+    "clamp_counterfactual_smed": true,
+    "enforce_counterfactual_monotonicity": true,
+    "min_monthly_cost_php": 1.0,
+    "residual_cv_bounds": [
+      0.15,
+      2.5
+    ]
+  },
+  "weibull_diagnostics": {
+    "annual_stoploss_cap_php": 450000.0,
+    "min_positive_obs": 5,
+    "log_k_bounds": [
+      -2.5,
+      2.5
+    ],
+    "log_lam_bounds": [
+      -2.0,
+      20.0
+    ]
+  },
+  "monte_carlo": {
+    "n_sim": 2000,
+    "default_horizon_months": 12,
+    "use_stochastic_severity_shock": true,
+    "scale_annual_cv_to_monthly": true,
+    "max_monthly_shock_cv": 5.0,
+    "pro_rate_stoploss_by_term": true,
+    "p_monthly": [
+      [
+        0.985,
+        0.013,
+        0.0018,
+        0.0002
+      ],
+      [
+        0.015,
+        0.968,
+        0.0155,
+        0.0015
+      ],
+      [
+        0.002,
+        0.022,
+        0.964,
+        0.012
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

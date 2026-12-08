@@ -1,0 +1,648 @@
+{
+  "lifestyle": {
+    "tobacco_choices": ["None", "Occasional / Light", "Current Regular Smoker / Vaper"],
+    "alcohol_choices": ["None", "Occasional / Social", "Regular / Heavy"],
+    "extreme_hobbies": {
+      "choices": ["None", "Mountaineering / Rock Climbing", "Scuba Diving / Watersports", "Motorsports / BMX", "Paragliding / Bungee / Parkour"],
+      "probs": [0.85, 0.05, 0.04, 0.04, 0.02]
+    }
+  },
+  "conditions_base_weights": {
+    "None": 0.486,
+    "Resolved Acute Hospitalization": 0.105,
+    "Mild Intermittent Asthma": 0.06,
+    "Moderate Asthma": 0.03,
+    "Severe Chronic Respiratory Disease": 0.01,
+    "Tuberculosis": 0.02,
+    "Allergic Rhinitis": 0.035,
+    "GERD": 0.03,
+    "Iron-Deficiency Anemia": 0.025,
+    "Hypertension": 0.03,
+    "High Cholesterol": 0.022,
+    "Diabetes": 0.015,
+    "Mental Health Condition": 0.062,
+    "Mild-Moderate Congenital Disorder": 0.013,
+    "Severe Congenital Disorder": 0.005,
+    "Cancer": 0.008,
+    "Cardiovascular Disease": 0.008,
+    "Severe Liver Disease": 0.006,
+    "Chronic Kidney Disease": 0.005,
+    "Recurrent Non-Chronic Consultations": 0.025
+  },
+  "high_severity_conditions": ["Diabetes", "Cancer", "Cardiovascular Disease", "Severe Chronic Respiratory Disease", "Severe Congenital Disorder", "Severe Liver Disease", "Chronic Kidney Disease"],
+  "risk_multipliers": {
+    "bmi": {
+      "obese_30_plus": {
+        "Diabetes": 3,
+        "Hypertension": 2.8,
+        "High Cholesterol": 2.6,
+        "Cardiovascular Disease": 2
+      },
+      "overweight_25_plus": {
+        "Diabetes": 1.7,
+        "Hypertension": 1.6,
+        "High Cholesterol": 1.6
+      },
+      "underweight_lt_18_5": {
+        "Diabetes": 0.5,
+        "Hypertension": 0.6,
+        "High Cholesterol": 0.6,
+        "Iron-Deficiency Anemia": 1.4
+      }
+    },
+    "sex": {
+      "Female": {
+        "Iron-Deficiency Anemia": 1.5
+      },
+      "Male": {
+        "Iron-Deficiency Anemia": 0.42
+      }
+    },
+    "tobacco": {
+      "Current Regular Smoker / Vaper": {
+        "Moderate Asthma": 2.2,
+        "Severe Chronic Respiratory Disease": 3.5,
+        "Tuberculosis": 1.6
+      },
+      "Occasional / Light": {
+        "Moderate Asthma": 1.3,
+        "Severe Chronic Respiratory Disease": 1.6
+      }
+    },
+    "alcohol": {
+      "Regular / Heavy": {
+        "Severe Liver Disease": 4,
+        "GERD": 1.8,
+        "Hypertension": 1.5
+      }
+    },
+    "age": {
+      "gte_23": {
+        "Hypertension": 1.5,
+        "High Cholesterol": 1.4,
+        "Diabetes": 1.3
+      },
+      "lt_18": {
+        "Hypertension": 0.5,
+        "High Cholesterol": 0.6
+      }
+    }
+  },
+  "templates": {
+    "_cardiometabolic": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Controlled / Stable", "Uncontrolled / Active / With Complications"],
+        "probs": [0.9, 0.1]
+      },
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.82, 0.18]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [1, 2, 3, 4],
+            "probs": [0.2, 0.4, 0.28, 0.12]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.84, 0.16]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.92, 0.08]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [3, 4, 5, 6, 7],
+            "probs": [0.15, 0.3, 0.3, 0.15, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1, 2, 3],
+            "probs": [0.65, 0.18, 0.12, 0.05]
+          }
+        }
+      }
+    },
+    "_severe_chronic": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Uncontrolled / Active / With Complications", "Controlled / Stable"],
+        "probs": [0.65, 0.35]
+      },
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": "Yes",
+          "recency": "<2 Years / Active",
+          "outpatient_1yr": {
+            "values": [2, 3, 4, 5],
+            "probs": [0.25, 0.35, 0.25, 0.15]
+          },
+          "hosp_2yr": {
+            "values": [0, 1, 2],
+            "probs": [0.4, 0.45, 0.15]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": "Yes",
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [4, 5, 6, 7, 8],
+            "probs": [0.15, 0.25, 0.25, 0.2, 0.15]
+          },
+          "hosp_2yr": {
+            "values": [1, 2, 3],
+            "probs": [0.25, 0.45, 0.3]
+          }
+        }
+      }
+    }
+  },
+  "condition_profiles": {
+    "None": {
+      "mode": "by_status",
+      "status": "Not Applicable",
+      "branches": {
+        "Not Applicable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.02, 0.98]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [0, 1, 2, 3],
+            "probs": [0.55, 0.28, 0.12, 0.05]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.98, 0.02]
+          }
+        }
+      }
+    },
+    "Resolved Acute Hospitalization": {
+      "mode": "by_recency",
+      "recency": {
+        "values": ["Currently Active / <2 Years", "2-5 Years"],
+        "probs": [0.65, 0.35]
+      },
+      "branches": {
+        "Currently Active / <2 Years": {
+          "status": "Not Applicable",
+          "maint_meds": "No",
+          "outpatient_1yr": {
+            "values": [0, 1, 2, 3],
+            "probs": [0.3, 0.35, 0.25, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [1, 2],
+            "probs": [0.88, 0.12]
+          }
+        },
+        "2-5 Years": {
+          "status": "Not Applicable",
+          "maint_meds": "No",
+          "outpatient_1yr": {
+            "values": [0, 1, 2],
+            "probs": [0.55, 0.32, 0.13]
+          },
+          "hosp_2yr": 0
+        }
+      }
+    },
+    "Recurrent Non-Chronic Consultations": {
+      "mode": "by_status",
+      "status": "Controlled / Stable",
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["No", "Yes"],
+            "probs": [0.97, 0.03]
+          },
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [4, 5, 6, 7],
+            "probs": [0.45, 0.3, 0.15, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.92, 0.08]
+          }
+        }
+      }
+    },
+    "Allergic Rhinitis": {
+      "mode": "by_status",
+      "status": "Controlled / Stable",
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["No", "Yes"],
+            "probs": [0.55, 0.45]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [1, 2, 3, 4],
+            "probs": [0.35, 0.35, 0.2, 0.1]
+          },
+          "hosp_2yr": 0
+        }
+      }
+    },
+    "GERD": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Controlled / Stable", "Uncontrolled / Active / With Complications"],
+        "probs": [0.9, 0.1]
+      },
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.5, 0.5]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [1, 2, 3],
+            "probs": [0.35, 0.45, 0.2]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.97, 0.03]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": "Yes",
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [3, 4, 5, 6],
+            "probs": [0.3, 0.35, 0.25, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1, 2],
+            "probs": [0.65, 0.28, 0.07]
+          }
+        }
+      }
+    },
+    "Iron-Deficiency Anemia": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Full Remission", "Controlled / Stable", "Uncontrolled / Active / With Complications"],
+        "probs": [0.25, 0.65, 0.1]
+      },
+      "branches": {
+        "Full Remission": {
+          "maint_meds": "No",
+          "recency": {
+            "values": ["2-5 Years", ">5 Years"],
+            "probs": [0.7, 0.3]
+          },
+          "outpatient_1yr": {
+            "values": [0, 1, 2],
+            "probs": [0.45, 0.4, 0.15]
+          },
+          "hosp_2yr": 0
+        },
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.6, 0.4]
+          },
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [1, 2, 3],
+            "probs": [0.35, 0.45, 0.2]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.97, 0.03]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": "Yes",
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [3, 4, 5, 6],
+            "probs": [0.3, 0.35, 0.25, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1, 2],
+            "probs": [0.7, 0.25, 0.05]
+          }
+        }
+      }
+    },
+    "Mild Intermittent Asthma": {
+      "mode": "by_status",
+      "status": "Controlled / Stable",
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["No", "Yes"],
+            "probs": [0.7, 0.3]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [0, 1, 2, 3],
+            "probs": [0.3, 0.4, 0.22, 0.08]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.9, 0.1]
+          }
+        }
+      }
+    },
+    "Moderate Asthma": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Controlled / Stable", "Uncontrolled / Active / With Complications"],
+        "probs": [0.88, 0.12]
+      },
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": "Yes",
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [1, 2, 3, 4],
+            "probs": [0.2, 0.42, 0.28, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.78, 0.22]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": "Yes",
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [3, 4, 5, 6, 7],
+            "probs": [0.15, 0.3, 0.3, 0.15, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [1, 2, 3],
+            "probs": [0.5, 0.38, 0.12]
+          }
+        }
+      }
+    },
+    "Tuberculosis": {
+      "mode": "by_recency",
+      "recency": {
+        "values": ["Currently Active / <2 Years", "2-5 Years", ">5 Years"],
+        "probs": [0.38, 0.42, 0.2]
+      },
+      "branches": {
+        "Currently Active / <2 Years": {
+          "mode": "by_status",
+          "status": {
+            "values": ["Controlled / Stable", "Uncontrolled / Active / With Complications"],
+            "probs": [0.85, 0.15]
+          },
+          "branches": {
+            "Controlled / Stable": {
+              "maint_meds": {
+                "values": ["Yes", "No"],
+                "probs": [0.55, 0.45]
+              },
+              "outpatient_1yr": {
+                "values": [2, 3, 4],
+                "probs": [0.35, 0.4, 0.25]
+              },
+              "hosp_2yr": {
+                "values": [0, 1],
+                "probs": [0.82, 0.18]
+              }
+            },
+            "Uncontrolled / Active / With Complications": {
+              "maint_meds": "Yes",
+              "outpatient_1yr": {
+                "values": [4, 5, 6, 7],
+                "probs": [0.25, 0.35, 0.25, 0.15]
+              },
+              "hosp_2yr": {
+                "values": [1, 2],
+                "probs": [0.65, 0.35]
+              }
+            }
+          }
+        },
+        "_default": {
+          "status": "Full Remission",
+          "maint_meds": "No",
+          "outpatient_1yr": {
+            "values": [0, 1, 2],
+            "probs": [0.5, 0.35, 0.15]
+          },
+          "hosp_2yr": 0
+        }
+      }
+    },
+    "Hypertension": {
+      "template": "_cardiometabolic"
+    },
+    "High Cholesterol": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Controlled / Stable", "Uncontrolled / Active / With Complications"],
+        "probs": [0.9, 0.1]
+      },
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.4, 0.6]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [1, 2, 3, 4],
+            "probs": [0.2, 0.4, 0.28, 0.12]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.96, 0.04]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.65, 0.35]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [3, 4, 5, 6, 7],
+            "probs": [0.15, 0.3, 0.3, 0.15, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.9, 0.1]
+          }
+        }
+      }
+    },
+    "Diabetes": {
+      "template": "_cardiometabolic"
+    },
+    "Mental Health Condition": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Full Remission", "Controlled / Stable", "Uncontrolled / Active / With Complications"],
+        "probs": [0.35, 0.58, 0.07]
+      },
+      "branches": {
+        "Full Remission": {
+          "maint_meds": "No",
+          "recency": {
+            "values": ["2-5 Years", ">5 Years"],
+            "probs": [0.7, 0.3]
+          },
+          "outpatient_1yr": {
+            "values": [0, 1, 2],
+            "probs": [0.45, 0.4, 0.15]
+          },
+          "hosp_2yr": 0
+        },
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.6, 0.4]
+          },
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [1, 2, 3, 4],
+            "probs": [0.25, 0.35, 0.25, 0.15]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.94, 0.06]
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": "Yes",
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [4, 5, 6, 7, 8],
+            "probs": [0.2, 0.3, 0.25, 0.15, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1, 2],
+            "probs": [0.5, 0.38, 0.12]
+          }
+        }
+      }
+    },
+    "Mild-Moderate Congenital Disorder": {
+      "mode": "by_status",
+      "status": "Controlled / Stable",
+      "branches": {
+        "Controlled / Stable": {
+          "maint_meds": {
+            "values": ["Yes", "No"],
+            "probs": [0.4, 0.6]
+          },
+          "recency": "Not Applicable",
+          "outpatient_1yr": {
+            "values": [1, 2, 3, 4],
+            "probs": [0.35, 0.35, 0.2, 0.1]
+          },
+          "hosp_2yr": {
+            "values": [0, 1],
+            "probs": [0.8, 0.2]
+          }
+        }
+      }
+    },
+    "Cancer": {
+      "mode": "by_status",
+      "status": {
+        "values": ["Full Remission", "Uncontrolled / Active / With Complications"],
+        "probs": [0.45, 0.55]
+      },
+      "branches": {
+        "Full Remission": {
+          "mode": "by_recency",
+          "recency": {
+            "values": ["2-5 Years", ">5 Years"],
+            "probs": [0.6, 0.4]
+          },
+          "branches": {
+            ">5 Years": {
+              "maint_meds": {
+                "values": ["Yes", "No"],
+                "probs": [0.15, 0.85]
+              },
+              "outpatient_1yr": {
+                "values": [2, 3, 4],
+                "probs": [0.4, 0.4, 0.2]
+              },
+              "hosp_2yr": {
+                "values": [0, 1],
+                "probs": [0.92, 0.08]
+              }
+            },
+            "2-5 Years": {
+              "maint_meds": {
+                "values": ["Yes", "No"],
+                "probs": [0.3, 0.7]
+              },
+              "outpatient_1yr": {
+                "values": [2, 3, 4],
+                "probs": [0.4, 0.4, 0.2]
+              },
+              "hosp_2yr": {
+                "values": [0, 1],
+                "probs": [0.82, 0.18]
+              }
+            },
+            "_default": {
+              "maint_meds": {
+                "values": ["Yes", "No"],
+                "probs": [0.5, 0.5]
+              },
+              "outpatient_1yr": {
+                "values": [2, 3, 4],
+                "probs": [0.4, 0.4, 0.2]
+              },
+              "hosp_2yr": {
+                "values": [0, 1],
+                "probs": [0.7, 0.3]
+              }
+            }
+          }
+        },
+        "Uncontrolled / Active / With Complications": {
+          "maint_meds": "Yes",
+          "recency": "Currently Active / <2 Years",
+          "outpatient_1yr": {
+            "values": [4, 5, 6, 7, 8],
+            "probs": [0.2, 0.25, 0.25, 0.15, 0.15]
+          },
+          "hosp_2yr": {
+            "values": [1, 2, 3],
+            "probs": [0.3, 0.45, 0.25]
+          }
+        }
+      }
+    },
+    "Severe Chronic Respiratory Disease": {
+      "template": "_severe_chronic"
+    },
+    "Severe Congenital Disorder": {
+      "template": "_severe_chronic"
+    },
+    "Cardiovascular Disease": {
+      "template": "_severe_chronic"
+    },
+    "Severe Liver Disease": {
+      "template": "_severe_chronic"
+    },
+    "Chronic Kidney Disease": {
+      "template": "_severe_chronic"
+    }
+  }
+}

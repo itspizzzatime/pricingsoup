@@ -1,0 +1,69 @@
+{
+  "medical_trend_factor": 1.09,
+  "default_av": 0.8,
+  "plan_tier_order": [
+    "Basic",
+    "Standard",
+    "Plus"
+  ],
+  "plan_tier_av_rules": [
+    ["basic", 0.7],
+    ["standard", 0.8],
+    ["plus", 0.85]
+  ],
+  "cob": {
+    "philhealth_discount": 0.12,
+    "parent_hmo_discount": 0.25,
+    "max_discount": 0.35
+  },
+  "riders": {
+    "default_annual_pure_php": 450.0,
+    "annual_pure_php_by_column": {
+      "Hazardous_Hobby_Rider_Requested": 450.0,
+      "Maternity_Rider_Requested": 450.0
+    },
+    "truthy_values": ["yes", "true", "1", "active"]
+  },
+  "loadings": {
+    "risk_contingency_margin": 0.05,
+    "fixed_admin_annual_php": 350.0,
+    "var_expense_ratio": 0.12,
+    "profit_margin_ratio": 0.05
+  },
+  "export": {
+    "mlr_coefficients_csv": "mlr_stage3_coefficients.csv",
+    "student_pricing_csv": "student_pricing_results.csv",
+    "portfolio_mc_summary_csv": "portfolio_mc_summary.csv",
+    "student_pricing_columns": [
+      "Policy_ID",
+      "Age",
+      "Sex",
+      "BMI",
+      "Biometric_Verify_Flag",
+      "S_med",
+      "Initial_State_Code",
+      "Initial_State_S0",
+      "Selected_Plan_Tier",
+      "Term_Months",
+      "MLR_Pred_R1_PHP",
+      "MLR_Pred_R2_PHP",
+      "MLR_Pred_R3_PHP",
+      "MLR_Proxy_R4_PHP",
+      "MC_Expected_Gross_Loss_PHP",
+      "MC_Std_Gross_Loss_PHP",
+      "MC_P95_Gross_Loss_PHP",
+      "MC_P99_Gross_Loss_PHP",
+      "MC_Prob_Enter_R4_Pct",
+      "Trend_Factor",
+      "AV_Factor",
+      "COB_Discount",
+      "Active_Rider_Count",
+      "Rider_Pure_PHP",
+      "Expected_Net_Claim_PHP",
+      "Pure_Premium_PHP",
+      "Gross_Premium_PHP",
+      "Monthly_Gross_Premium_PHP",
+      "Target_Student_MLR_Pct"
+    ]
+  }
+}

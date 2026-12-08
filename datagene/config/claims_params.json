@@ -1,0 +1,88 @@
+{
+  "default_seed": 2026,
+  "annual_stoploss_cap_php": 450000.0,
+  "methodology_r4_r3_proxy": 2.5,
+  "state_claim_params": {
+    "1": {
+      "label": "Low (R1)",
+      "op_base_rate": 0.85,
+      "op_unit_mean": 950.0,
+      "op_unit_cv": 0.35,
+      "rx_acute_mean": 350.0,
+      "maint_monthly_mean": 480.0,
+      "hosp_base_rate": 0.035,
+      "hosp_unit_mean": 15500.0,
+      "hosp_unit_cv": 0.45
+    },
+    "2": {
+      "label": "Moderate (R2)",
+      "op_base_rate": 1.85,
+      "op_unit_mean": 1250.0,
+      "op_unit_cv": 0.35,
+      "rx_acute_mean": 480.0,
+      "maint_monthly_mean": 880.0,
+      "hosp_base_rate": 0.115,
+      "hosp_unit_mean": 25000.0,
+      "hosp_unit_cv": 0.45
+    },
+    "3": {
+      "label": "High (R3)",
+      "op_base_rate": 3.3,
+      "op_unit_mean": 1700.0,
+      "op_unit_cv": 0.35,
+      "rx_acute_mean": 650.0,
+      "maint_monthly_mean": 1550.0,
+      "hosp_base_rate": 0.28,
+      "hosp_unit_mean": 44000.0,
+      "hosp_unit_cv": 0.45
+    },
+    "4": {
+      "label": "Critical (R4)",
+      "op_base_rate": 5.6,
+      "op_unit_mean": 2400.0,
+      "op_unit_cv": 0.35,
+      "rx_acute_mean": 950.0,
+      "maint_monthly_mean": 3200.0,
+      "hosp_base_rate": 0.72,
+      "hosp_unit_mean": 88000.0,
+      "hosp_unit_cv": 0.45
+    }
+  },
+  "covariate_loadings": {
+    "age_baseline": 18.0,
+    "bmi_normal_lower": 18.0,
+    "bmi_normal_upper": 23.0,
+    "outpatient_freq": {
+      "op_prior": 0.48,
+      "s_med_excess": 0.16,
+      "age_c": 0.05,
+      "female": 0.22,
+      "bmi_excess": 0.04,
+      "tob": 0.18
+    },
+    "outpatient_sev": {
+      "age_c": 0.012,
+      "s_med_excess": 0.015,
+      "bmi_excess": 0.008
+    },
+    "pharmacy": {
+      "maint_s_med_excess": 0.045,
+      "maint_age_c": 0.015,
+      "maint_cv": 0.25,
+      "acute_rx_cv": 0.35
+    },
+    "inpatient_freq": {
+      "hosp_prior": 0.14,
+      "s_med_excess": 0.025,
+      "age_c": 0.008,
+      "bmi_excess": 0.012,
+      "tob": 0.035,
+      "female": 0.015
+    },
+    "inpatient_sev": {
+      "age_c": 0.015,
+      "s_med_excess": 0.025,
+      "tob": 0.01
+    }
+  }
+}
