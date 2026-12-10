@@ -1,5 +1,4 @@
 function fig = plot_hurdle_negbinom_dashboard(dfClaims, markovCfg, pricingCfg)
-%PLOT_HURDLE_NEGBINOM_DASHBOARD Show censored severity, tier AV, and frequency fits.
 required = ["Annual_Inpatient_Claim_PHP", "Annual_Pharmacy_Claim_PHP", ...
     "Annual_Outpatient_Claim_PHP", "Annual_Gross_Claim_PHP", ...
     "Initial_State_S0", "Sim_Total_Claims_12m"];
@@ -17,77 +16,175 @@ fig = gobjects(3, 1);
 channelNames = ["Annual_Inpatient_Claim_PHP", "Annual_Pharmacy_Claim_PHP", ...
     "Annual_Outpatient_Claim_PHP"];
 channelLabels = ["Inpatient", "Pharmacy", "Outpatient"];
-fig(1) = figure("Name", "Channel Severity Utilization", "Color", "w");
-ax = axes(fig(1));
-hold(ax, "on");
-meanRatios = nan(1, numel(channelNames));
-medianRatios = nan(1, numel(channelNames));
-upperQuartileRatios = nan(1, numel(channelNames));
-for i = 1:numel(channelNames)
+nChannels = numel(channelNames);
+y = 1:nChannels;
+medianClaims = nan(1, nChannels);
+upperQuartileClaims = nan(1, nChannels);
+p90Claims = nan(1, nChannels);
+meanClaims = nan(1, nChannels);
+
+for i = 1:nChannels
     values = double(dfClaims.(channelNames(i)));
     positive = values(values > 0);
     [scale, shape] = fitCensoredWeibull(positive, cap, weibullCfg);
-    q50 = scale * (-log(1 - 0.50))^(1 / shape);
-    q75 = scale * (-log(1 - 0.75))^(1 / shape);
-    q90 = scale * (-log(1 - 0.90))^(1 / shape);
-    meanRatios(i) = mean(positive) / q90 * 100;
-    medianRatios(i) = q50 / q90 * 100;
-    upperQuartileRatios(i) = q75 / q90 * 100;
+    medianClaims(i) = scale * (-log(1 - 0.50))^(1 / shape);
+    upperQuartileClaims(i) = scale * (-log(1 - 0.75))^(1 / shape);
+    p90Claims(i) = scale * (-log(1 - 0.90))^(1 / shape);
+    meanClaims(i) = mean(positive);
 end
-for i = 1:numel(channelNames)
-    barh(ax, i, 100, "FaceColor", [0.9 0.92 0.95], "EdgeColor", "none", ...
-        "HandleVisibility", "off");
-    barh(ax, i, meanRatios(i), "FaceColor", [0.2 0.48 0.68], ...
-        "DisplayName", displayName(i, "Empirical positive mean / P90"));
+
+medianPct = 100 * medianClaims ./ p90Claims;
+upperQuartilePct = 100 * upperQuartileClaims ./ p90Claims;
+meanPct = 100 * meanClaims ./ p90Claims;
+
+fig(1) = figure("Name", "Channel Severity Utilization", ...
+    "Color", "w", "Position", [100, 100, 1000, 480]);
+ax = axes(fig(1), "Color", [0.973 0.980 0.988]);
+hold(ax, "on");
+
+bar90 = barh(ax, y, repmat(100, 1, nChannels), 0.54, ...
+    "FaceColor", [0.886 0.910 0.941], "EdgeColor", "none", ...
+    "DisplayName", "90th Percentile");
+bar75 = barh(ax, y, upperQuartilePct, 0.54, ...
+    "FaceColor", [0.576 0.773 0.992], "EdgeColor", "none", ...
+    "DisplayName", "75th Percentile");
+bar50 = barh(ax, y, medianPct, 0.54, ...
+    "FaceColor", [0.231 0.510 0.965], "EdgeColor", "none", ...
+    "DisplayName", "50th Percentile (Weibull Median)");
+barMean = barh(ax, y, meanPct, 0.22, ...
+    "FaceColor", [0.059 0.090 0.165], "EdgeColor", "none", ...
+    "DisplayName", "Average Claim Amount (Mean)");
+
+for i = 1:nChannels
+    text(ax, medianPct(i), y(i) + 0.35, sprintf("PHP %.0f", medianClaims(i)), ...
+        "HorizontalAlignment", "center", "FontWeight", "bold", ...
+        "FontSize", 8.5, "Color", [0.114 0.306 0.847]);
+    text(ax, 101.5, y(i), sprintf("90th Percentile:\nPHP %.0f", p90Claims(i)), ...
+        "VerticalAlignment", "middle", "FontWeight", "bold", ...
+        "FontSize", 8.5, "Color", [0.278 0.333 0.412]);
+    text(ax, meanPct(i) - 9.7, y(i), sprintf("PHP %.0f", meanClaims(i)), ...
+        "VerticalAlignment", "middle", "FontWeight", "bold", ...
+        "FontSize", 8.5, "Color", "w");
+    text(ax, upperQuartilePct(i), y(i) + 0.35, ...
+        sprintf("PHP %.0f", upperQuartileClaims(i)), ...
+        "HorizontalAlignment", "center", "FontWeight", "bold", ...
+        "FontSize", 8.5, "Color", [0.012 0.412 0.631]);
 end
-for i = 1:numel(channelNames)
-    scatter(ax, medianRatios(i), i, 58, "o", "filled", ...
-        "DisplayName", displayName(i, "Weibull median"));
-    scatter(ax, upperQuartileRatios(i), i, 58, "d", "filled", ...
-        "DisplayName", displayName(i, "Weibull 75th percentile"));
-end
-xline(ax, 100, "--k", "Weibull P90 = 100%");
-yticks(ax, 1:numel(channelLabels));
+
+yticks(ax, y);
 yticklabels(ax, channelLabels);
-xlim(ax, [0 max(120, 1.1 * max(meanRatios, [], "omitnan"))]);
-title(ax, "Channel Severity Utilization");
-xlabel(ax, "Share of Weibull Positive-Claim P90 (%)");
-legend(ax, "Location", "best");
+xlim(ax, [0, max(120, 1.1 * max([100, meanPct], [], "omitnan"))]);
+xticks(ax, [0 25 50 75 100]);
+xticklabels(ax, ["0%", "25%", "50%", "75%", "100%"]);
+title(ax, "Benefit Utilization Distribution", ...
+    "FontSize", 13, "FontWeight", "bold");
+subtitle(ax, "Average Claim Amount vs. Total Spend", "FontSize", 9.2);
+legend(ax, [bar90, bar75, bar50, barMean], "Location", "southoutside", ...
+    "NumColumns", 2, "Box", "off", "FontSize", 9);
 grid(ax, "on");
+ax.GridLineStyle = "--";
+ax.GridAlpha = 0.4;
+ax.Box = "off";
+apply_plot_style(ax);
 
 fig(2) = figure("Name", "AV-Adjusted Weibull Exceedance", "Color", "w");
 ax = axes(fig(2));
+apply_plot_style(ax);
+ax.Color = [0.973 0.980 0.988];
 hold(ax, "on");
+
 gross = double(dfClaims.Annual_Gross_Claim_PHP);
 nStudents = height(dfClaims);
-colors = lines(numel(tierOrder));
+tierColors = [0.231 0.510 0.965; 0.063 0.725 0.506; 0.545 0.361 0.965];
+avValues = arrayfun(@(tier) planAV(tier, avRules, defaultAv), tierOrder);
+xMax = max(cap * max([1; avValues(:)]));
+x = linspace(0, xMax, 800);
+
+patch(ax, [0 50000 50000 0], [0 0 100 100], [0.863 0.988 0.906], ...
+    "FaceAlpha", 0.28, "EdgeColor", "none", "HandleVisibility", "off");
+patch(ax, [50000 150000 150000 50000], [0 0 100 100], [0.996 0.953 0.780], ...
+    "FaceAlpha", 0.28, "EdgeColor", "none", "HandleVisibility", "off");
+patch(ax, [150000 xMax xMax 150000], [0 0 100 100], [0.996 0.886 0.886], ...
+    "FaceAlpha", 0.28, "EdgeColor", "none", "HandleVisibility", "off");
+
+text(ax, 25000, 96, "Routine Care Zone", "HorizontalAlignment", "center", ...
+    "FontSize", 8.5, "FontWeight", "bold", "Color", [0.020 0.588 0.412]);
+text(ax, 100000, 96, "Moderate Hospitalization", "HorizontalAlignment", "center", ...
+    "FontSize", 8.5, "FontWeight", "bold", "Color", [0.706 0.325 0.035]);
+text(ax, min(325000, 0.75*xMax), 96, "Severe Inpatient Zone", ...
+    "HorizontalAlignment", "center", "FontSize", 8.5, ...
+    "FontWeight", "bold", "Color", [0.725 0.110 0.110]);
+
+curveHandles = gobjects(1, numel(tierOrder));
+legendEntries = strings(1, numel(tierOrder));
 for i = 1:numel(tierOrder)
-    av = planAV(tierOrder(i), avRules, defaultAv);
+    av = avValues(i);
     effCap = cap * av;
     covered = gross * av;
     positive = covered(covered > 0);
+    pClaim = numel(positive) / nStudents;
     [scale, shape] = fitCensoredWeibull(positive, effCap, weibullCfg);
-    x = linspace(0, max(cap * max(1, defaultAv), effCap), 400);
-    survival = exp(-(x / scale).^shape);
-    exceedance = 100 * (numel(positive) / nStudents) .* survival;
-    exceedance(x >= effCap) = 0;
-    plot(ax, x, exceedance, "LineWidth", 1.8, "Color", colors(i, :), ...
-        "DisplayName", sprintf("%s (AV %.0f%%)", tierOrder(i), 100 * av));
-    xline(ax, effCap, "--", "Color", colors(i, :), ...
-        "HandleVisibility", "off");
-end
-title(ax, "AV-Adjusted Hurdle Weibull Exceedance");
-xlabel(ax, "Covered Claim (PHP)");
-ylabel(ax, "P(Bill > x) (%)");
-legend(ax, "Location", "best");
-grid(ax, "on");
 
-fig(3) = figure("Name", "Negative Binomial Claim Frequency", "Color", "w");
-ax = axes(fig(3));
+    exceedance = 100 * pClaim .* exp(-(x / scale).^shape);
+    exceedance(x >= effCap) = 0;
+    curveHandles(i) = plot(ax, x, exceedance, "LineWidth", 1.8, ...
+        "Color", tierColors(i, :));
+
+    xline(ax, effCap, "--", "Color", tierColors(i, :), ...
+        "LineWidth", 1.4, "HandleVisibility", "off");
+    text(ax, effCap, max(5, 68 - 8*i), ...
+        sprintf("%s Cap\nPHP %.0f", tierOrder(i), effCap), ...
+        "HorizontalAlignment", "right", "FontSize", 8, ...
+        "FontWeight", "bold", "Color", tierColors(i, :), ...
+        "BackgroundColor", "w", "EdgeColor", tierColors(i, :), "Margin", 2.5);
+
+    medianPositive = scale * (-log(1 - 0.50))^(1 / shape);
+    if pClaim > 0.10
+        p90 = scale * (-log(1 - (0.90 - (1 - pClaim)) / pClaim))^(1 / shape);
+    else
+        p90 = 0;
+    end
+    legendEntries(i) = sprintf("%s (AV %.0f%%) — Median: %.0f | 90th %%tile: %.0f", ...
+        tierOrder(i), 100 * av, medianPositive, p90);
+end
+
+yline(ax, 10, ":", "Color", [0.392 0.455 0.545], ...
+    "LineWidth", 1.2, "HandleVisibility", "off");
+text(ax, xMax, 12.2, "10% Tail Risk (90th Percentile)", ...
+    "HorizontalAlignment", "right", "FontSize", 8.2, ...
+    "FontWeight", "bold", "Color", [0.278 0.333 0.412]);
+yline(ax, 5, ":", "Color", [0.392 0.455 0.545], ...
+    "LineWidth", 1.2, "HandleVisibility", "off");
+text(ax, xMax, 2.5, "5% Catastrophic Risk (95th Percentile)", ...
+    "HorizontalAlignment", "right", "FontSize", 8.2, ...
+    "FontWeight", "bold", "Color", [0.278 0.333 0.412]);
+
+xlim(ax, [0 xMax]);
+ylim(ax, [0 102]);
+xlabel(ax, "Covered Claim (PHP)", "FontWeight", "bold");
+ylabel(ax, "P(Bill > x) (%)", "FontWeight", "bold");
+title(ax, "Annual Claim Risk by Plan Tier", "FontSize", 13, "FontWeight", "bold");
+subtitle(ax, "AV-adjusted hurdle-Weibull exceedance probability");
+legend(ax, curveHandles, legendEntries, "Location", "southoutside", ...
+    "NumColumns", 1, "Box", "on", "Color", "w", "FontSize", 8.8);
+grid(ax, "on");
+ax.GridLineStyle = "--";
+ax.GridColor = [0.75 0.75 0.75];
+ax.GridAlpha = 0.6;
+ax.Layer = "top";
+apply_plot_style(ax);
+
+% chart 3 - negative binomial pmf
+fig(3) = figure("Name", "Negative Binomial Claim Frequency", ...
+    "Color", "w", "Position", [180, 180, 1000, 520]);
+ax = axes(fig(3), "Color", [0.973 0.980 0.988]);
 hold(ax, "on");
+
 states = string(dfClaims.Initial_State_S0);
 claimCounts = double(dfClaims.Sim_Total_Claims_12m);
-k = 0:15;
+k = 0:12;
+legendEntries = strings(1, numel(stateOrder));
+
 for i = 1:numel(stateOrder)
     counts = claimCounts(states == stateOrder(i));
     if isempty(counts)
@@ -98,19 +195,35 @@ for i = 1:numel(stateOrder)
         error("plot_hurdle_negbinom_dashboard:InvalidCounts", ...
             "Sim_Total_Claims_12m must contain nonnegative integer counts.");
     end
+
     [r, p] = fitNegativeBinomial(counts);
     mu = mean(counts);
-    zeroPct = 100 * mean(counts == 0);
-    plot(ax, k, negativeBinomialPmf(k, r, p), "o-", "Color", colorsForState(i), ...
-        "DisplayName", sprintf("%s: \\mu=%.2f, r=%.2f, zero=%.1f%%", ...
-        stateOrder(i), mu, r, zeroPct));
+    pmfPct = 100 * negativeBinomialPmf(k, r, p);
+    color = ax.ColorOrder(mod(i - 1, size(ax.ColorOrder, 1)) + 1, :);
+
+    plot(ax, k, pmfPct, "-o", "LineWidth", 2, "MarkerSize", 4, ...
+        "Color", color, "MarkerFaceColor", color);
+    legendEntries(i) = sprintf("%s (Mean: %.1f claims | 0-claim chance: %.1f%%)", ...
+        stateOrder(i), mu, pmfPct(1));
 end
-title(ax, "Negative Binomial Claim Frequency by Initial State");
-xlabel(ax, "Annual Claim Count (k)");
-ylabel(ax, "Fitted PMF");
+
 xticks(ax, k);
-legend(ax, "Location", "best");
+xticklabels(ax, [string(0:11), "12+"]);
+xlabel(ax, "Number of Claims Filed in 12 Months", ...
+    "FontWeight", "bold", "FontSize", 10.5);
+ylabel(ax, "Probability of Exact Claim Count (%)", ...
+    "FontWeight", "bold", "FontSize", 10.5);
+title(ax, "Annual Claim Count Distribution", "FontSize", 13, ...
+    "FontWeight", "bold");
+subtitle(ax, "Negative Binomial Frequency Model", "FontSize", 9.5);
+legend(ax, legendEntries, "Location", "northeast", "Box", "on", ...
+    "Color", "w", "FontSize", 9);
 grid(ax, "on");
+ax.GridLineStyle = "--";
+ax.GridAlpha = 0.4;
+ax.Box = "off";
+apply_plot_style(ax);
+exportgraphics(fig(3), "negative_binomial.png", "Resolution", 150);
 end
 
 function [scale, shape] = fitCensoredWeibull(values, capValue, weibullCfg)
@@ -248,11 +361,6 @@ if index == 1
 else
     name = "";
 end
-end
-
-function color = colorsForState(index)
-palette = lines(4);
-color = palette(index, :);
 end
 
 function requireColumns(tbl, names)

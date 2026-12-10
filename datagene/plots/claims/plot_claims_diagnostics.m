@@ -16,6 +16,7 @@ states = string(dfClaims.Initial_State_S0);
 
 fig(1) = figure("Name", "Monthly Claims by State", "Color", "w");
 ax = axes(fig(1));
+apply_plot_style(ax);
 monthly = max(double(dfClaims.Monthly_Gross_Claim_PHP), 1);
 boxchart(ax, categorical(states, stateOrder), monthly);
 set(ax, "YScale", "log");
@@ -23,9 +24,11 @@ title(ax, "Monthly Gross Claims by Initial State");
 xlabel(ax, "Initial Markov State (S0)");
 ylabel(ax, "Monthly Gross Claim (PHP, log scale)");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(2) = figure("Name", "Mean Monthly Claim by Cost Bucket", "Color", "w");
 ax = axes(fig(2));
+apply_plot_style(ax);
 components = ["Annual_Outpatient_Claim_PHP", "Annual_Pharmacy_Claim_PHP", ...
     "Annual_Inpatient_Claim_PHP"];
 means = groupedMeans(dfClaims, states, stateOrder, components) / 12;
@@ -37,9 +40,11 @@ xlabel(ax, "Initial Markov State (S0)");
 ylabel(ax, "Mean Monthly Claim (PHP)");
 legend(ax, ["Outpatient", "Pharmacy", "Inpatient / ER"], "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(3) = figure("Name", "Gross Claims by PhilHealth Status", "Color", "w");
 ax = axes(fig(3));
+apply_plot_style(ax);
 eligibleValues = dfClaims.Insurable_Eligible;
 if islogical(eligibleValues) || isnumeric(eligibleValues)
     eligible = logical(eligibleValues);
@@ -66,6 +71,7 @@ xlabel(ax, "Initial Markov State (S0)");
 ylabel(ax, "Mean Monthly Gross Claim (PHP)");
 legend(ax, cellstr(phOrder), "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 end
 
 function means = groupedMeans(tbl, labels, groupOrder, variables)
@@ -88,3 +94,5 @@ if ~isempty(missing)
         "Missing required columns: %s", strjoin(missing, ", "));
 end
 end
+
+

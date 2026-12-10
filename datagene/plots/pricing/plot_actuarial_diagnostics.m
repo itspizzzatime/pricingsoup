@@ -12,20 +12,23 @@ tierOrder = string(pricingCfg.plan_tier_order);
 
 fig(1) = figure("Name", "Portfolio MLR Distribution", "Color", "w");
 ax = axes(fig(1));
+apply_plot_style(ax);
 mlr = double(portMlrDist(:));
-histogram(ax, mlr, 40, "FaceColor", [47 85 151] / 255);
+histogram(ax, mlr, 40, "FaceColor", ax.ColorOrder(1, :));
 hold(ax, "on");
 xline(ax, mean(mlr), "-", sprintf("Mean %.1f%%", mean(mlr)), "LineWidth", 1.8);
 xline(ax, percentile(mlr, 95), "--", sprintf("P95 %.1f%%", percentile(mlr, 95)));
 xline(ax, percentile(mlr, 99), "--", sprintf("P99 %.1f%%", percentile(mlr, 99)));
-xline(ax, 100, ":k", "Breakeven");
+xline(ax, 100, ":", "Breakeven", "Color", ax.ColorOrder(5, :));
 title(ax, sprintf("Portfolio MLR Distribution (%s Runs)", string(numel(mlr))));
 xlabel(ax, "Portfolio Medical Loss Ratio (%)");
 ylabel(ax, "Simulation Count");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(2) = figure("Name", "Monthly Gross Premium by State and Tier", "Color", "w");
 ax = axes(fig(2));
+apply_plot_style(ax);
 states = string(dfPriced.Initial_State_S0);
 tiers = string(dfPriced.Selected_Plan_Tier);
 boxchart(ax, categorical(states, insStates), ...
@@ -36,9 +39,11 @@ xlabel(ax, "Initial Markov State (S0)");
 ylabel(ax, "Monthly Gross Premium (PHP)");
 legend(ax, "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(3) = figure("Name", "COB Offset Effect on Monthly Premium", "Color", "w");
 ax = axes(fig(3));
+apply_plot_style(ax);
 cobOrder = ["No COB (0%)", "PhilHealth Only", "Parent HMO Only", "Dual COB (Capped)"];
 cobValues = string(dfPriced.COB_Profile);
 cobOrder = cobOrder(ismember(cobOrder, unique(cobValues)));
@@ -68,9 +73,11 @@ xlabel(ax, "Initial Markov State (S0)");
 ylabel(ax, "Mean Monthly Gross Premium (PHP)");
 legend(ax, cobOrder, "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(4) = figure("Name", "Positive Claim Severity and Weibull Fit", "Color", "w");
 ax = axes(fig(4));
+apply_plot_style(ax);
 moderate = "Moderate (R2)";
 stateLabels = string(dfAll.Initial_State_S0);
 focusState = moderate;
@@ -86,6 +93,7 @@ if numel(positive) >= 5 && any(fitRow)
     x = linspace(max(1, min(positive)), percentile(positive, 98), 250);
     histogram(ax, positive(positive <= max(x)), 25, ...
         "Normalization", "pdf", "FaceAlpha", 0.45, ...
+        "FaceColor", ax.ColorOrder(1, :), ...
         "DisplayName", "Empirical positive claims");
     hold(ax, "on");
     density = (shape / scale) .* (x / scale).^(shape - 1) .* ...
@@ -102,6 +110,7 @@ else
     axis(ax, "off");
 end
 grid(ax, "on");
+apply_plot_style(ax);
 end
 
 function value = percentile(values, percentileValue)

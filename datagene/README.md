@@ -266,6 +266,10 @@ The single summary row contains `Insurable_Students`, `Total_Gross_Premium_PHP`,
 
 Plot implementations are organized by subject under `plots/`:
 
+All figures use the shared styling in `plots/apply_plot_style.m` for a consistent palette,
+typography, backgrounds, and grid treatment. When calling individual plot functions, add the
+`plots/` directory and its subdirectories to the MATLAB path with `addpath(genpath('plots'))`.
+
 * `plots/eda/plot_cohort_overview.m` — generated cohort profile.
 * `plots/claims/plot_claims_diagnostics.m` — monthly claims, cost components, and coverage split.
 * `plots/claims/plot_hurdle_negbinom_dashboard.m` — right-censored Weibull severity,

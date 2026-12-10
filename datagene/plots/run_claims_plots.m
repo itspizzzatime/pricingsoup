@@ -1,4 +1,5 @@
 %RUN_CLAIMS_PLOTS Load repository claims data and open the core diagnostic figures.
+
 plotsDir = fileparts(mfilename("fullpath"));
 repoRoot = fileparts(plotsDir);
 addpath(genpath(plotsDir));
@@ -11,5 +12,6 @@ markovCfg = jsondecode(fileread(fullfile(repoRoot, "config", "markov_and_mlr.jso
 pricingCfg = jsondecode(fileread(fullfile(repoRoot, "config", "pricing_assumptions.json")));
 
 plot_cohort_overview(dfRaw);
-plot_claims_diagnostics(dfClaims, string(markovCfg.state_order));
-plot_hurdle_negbinom_dashboard(dfClaims, markovCfg, pricingCfg);
+%plot_claims_diagnostics(dfClaims, string(markovCfg.state_order));
+%plot_hurdle_negbinom_dashboard(dfClaims, markovCfg, pricingCfg);
+

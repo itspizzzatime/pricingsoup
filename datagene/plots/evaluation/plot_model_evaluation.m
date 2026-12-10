@@ -12,6 +12,7 @@ fig = gobjects(4, 1);
 
 fig(1) = figure("Name", "Decile Lift and Calibration", "Color", "w");
 ax = axes(fig(1));
+apply_plot_style(ax);
 x = double(decile.Decile);
 plot(ax, x, double(decile.Mean_Actual_PHP), "o-", "LineWidth", 2, ...
     "DisplayName", "Actual term gross claim");
@@ -24,13 +25,15 @@ ylabel(ax, "Mean Term Gross Claim (PHP)");
 xticks(ax, x);
 legend(ax, "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(2) = figure("Name", "MLR Residuals vs Fitted Claims", "Color", "w");
 ax = axes(fig(2));
+apply_plot_style(ax);
 residual = actual - predMlr;
 states = string(dfPriced.Initial_State_S0);
 stateOrder = ["Low (R1)", "Moderate (R2)", "High (R3)"];
-colors = lines(numel(stateOrder));
+colors = ax.ColorOrder(1:numel(stateOrder), :);
 hold(ax, "on");
 for i = 1:numel(stateOrder)
     mask = states == stateOrder(i);
@@ -43,14 +46,17 @@ xlabel(ax, "Fitted Static MLR Claim (PHP)");
 ylabel(ax, "Residual (PHP)");
 legend(ax, "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(3) = figure("Name", "Actuarial Lorenz Curve", "Color", "w");
 ax = axes(fig(3));
+apply_plot_style(ax);
 [~, order] = sort(predMc, "ascend");
 population = (0:numel(actual))' / numel(actual);
 cumulativeModel = [0; cumsum(actual(order)) / sum(actual)];
 cumulativeOracle = [0; cumsum(sort(actual)) / sum(actual)];
-plot(ax, population, population, ":k", "DisplayName", "Random equality");
+plot(ax, population, population, ":", "Color", [0.392 0.455 0.545], ...
+    "DisplayName", "Random equality");
 hold(ax, "on");
 plot(ax, population, cumulativeModel, "LineWidth", 2, ...
     "DisplayName", sprintf("MC model (Gini %.3f)", ...
@@ -62,9 +68,11 @@ xlabel(ax, "Cumulative Share of Insured Students");
 ylabel(ax, "Cumulative Share of Actual Claims");
 legend(ax, "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 
 fig(4) = figure("Name", "Solvency Stress Tests", "Color", "w");
 ax = axes(fig(4));
+apply_plot_style(ax);
 y = 1:height(stress);
 barh(ax, y + 0.18, double(stress.Mean_MLR_Pct), 0.35, ...
     "DisplayName", "Mean MLR");
@@ -80,6 +88,7 @@ title(ax, "Solvency Stress Tests");
 xlabel(ax, "Portfolio Medical Loss Ratio (%)");
 legend(ax, "Location", "best");
 grid(ax, "on");
+apply_plot_style(ax);
 end
 
 function requireColumns(tbl, names)
